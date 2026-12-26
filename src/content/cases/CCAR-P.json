@@ -1,0 +1,296 @@
+[
+ [
+  [
+   "A proposed workflow gives an agent final authority over irreversible decisions.",
+   "Keep consequential approval with a named accountable person.",
+   "Trace an exceptional case to its final authorizer.",
+   "Equate high confidence with authority.",
+   "La delegación depende de reversibilidad, impacto y responsabilidad."
+  ],
+  [
+   "A shared retrieval cache exposes records across departments.",
+   "Partition cached results by authorization context.",
+   "Query the same term under disjoint access grants.",
+   "Use the raw query as the only cache key.",
+   "El diseño debe preservar permisos a través de cada componente, incluida la caché."
+  ],
+  [
+   "A repeatable intake follows stable rules but needs flexible drafting.",
+   "Use deterministic routing around a bounded generation step.",
+   "Compare routes for identical inputs across multiple runs.",
+   "Let free-form planning select all mandatory steps.",
+   "Un flujo predecible puede incluir generación sin delegar el control completo."
+  ],
+  [
+   "The orchestrator cannot identify which branch produced a disputed finding.",
+   "Define typed handoffs with branch identity and evidence references.",
+   "Trace one final assertion back to the producing worker.",
+   "Merge untagged text from every worker.",
+   "Los contratos de entrega hacen posible depurar y recuperar cada rama."
+  ],
+  [
+   "A proposed redesign halves latency while doubling manual corrections.",
+   "Evaluate total cost per accepted outcome with the business owner.",
+   "Include reviewer time and rejected outputs in the comparison.",
+   "Optimize solely for generation speed.",
+   "La decisión de arquitectura debe defenderse con el valor del resultado."
+  ],
+  [
+   "A proposed runtime lacks a required region and tool capability.",
+   "Filter surfaces by residency and feature support before choosing a runtime.",
+   "Validate the complete feature set in the permitted region.",
+   "Assume feature parity across providers.",
+   "La superficie de despliegue y el entorno del agente son elecciones distintas."
+  ],
+  [
+   "A component benchmark passes but a launch surge overwhelms the queue.",
+   "Load-test the full path and bound admission at the bottleneck.",
+   "Measure queue age and completion under the target arrival rate.",
+   "Size the system from an isolated model benchmark.",
+   "La capacidad del sistema la determina el componente limitante."
+  ]
+ ],
+ [
+  [
+   "Simple classification and nuanced synthesis share an expensive model.",
+   "Benchmark task-specific routing under minimum quality constraints.",
+   "Compare cost and quality by task family.",
+   "Select one tier by aggregate score alone.",
+   "Cada familia puede requerir un equilibrio diferente entre costo y calidad."
+  ],
+  [
+   "A system prompt asks for both exhaustive and extremely short answers.",
+   "Specify precedence and explicit exception rules.",
+   "Test a case where completeness conflicts with brevity.",
+   "Add more conflicting superlatives.",
+   "Un conflicto de instrucciones exige una prioridad observable."
+  ],
+  [
+   "The team needs a stable mapping for ambiguous examples.",
+   "Provide diverse labeled demonstrations near the decision boundary.",
+   "Check consistency on unseen borderline inputs.",
+   "Add unrelated background without examples.",
+   "La técnica de few-shot muestra cómo resolver una frontera difícil."
+  ],
+  [
+   "Old conversation turns displace authoritative new evidence.",
+   "Budget context by relevance, authority and freshness.",
+   "Verify retention of the newest policy under token pressure.",
+   "Always truncate the most recent messages.",
+   "El espacio se asigna según utilidad y vigencia de la fuente."
+  ],
+  [
+   "Per-request metadata invalidates reusable context.",
+   "Place cache boundaries around the invariant shared prefix.",
+   "Track cache reads while varying a request identifier.",
+   "Put changing timestamps before the shared policy.",
+   "El orden y los puntos de corte determinan la posibilidad de reutilización."
+  ],
+  [
+   "Simple jobs consume deep reasoning budgets and miss deadlines.",
+   "Tune effort by difficulty and cap expensive paths.",
+   "Plot success and latency at several effort settings.",
+   "Maximize reasoning effort on every call.",
+   "Más cómputo solo conviene si mejora el resultado bajo el objetivo de servicio."
+  ]
+ ],
+ [
+  [
+   "A reporting workflow can erase customer records.",
+   "Reduce grants to the exact read operations required.",
+   "Attempt deletion under the reporting identity.",
+   "Ship all administrative functions to simplify discovery.",
+   "Un rol de consulta no necesita herramientas de modificación."
+  ],
+  [
+   "Every employee request reaches the backend as the same privileged user.",
+   "Propagate delegated identity and authorize each resource access.",
+   "Compare responses for two differently entitled users.",
+   "Trust a user ID supplied in generated prose.",
+   "Autenticación identifica al actor y autorización limita sus acciones."
+  ],
+  [
+   "Long documents saturate token throughput while request capacity is idle.",
+   "Reduce input volume or increase the binding token allowance.",
+   "Compare token usage against quota during queue growth.",
+   "Raise only the requests-per-minute ceiling.",
+   "Ampliar una cuota que no se agota no resuelve el cuello de botella."
+  ],
+  [
+   "Support cannot tell whether retrieval or generation caused a slow response.",
+   "Instrument stage spans under a common request trace.",
+   "Reconstruct the critical path for a slow request.",
+   "Collect only total response time.",
+   "La medición por etapa permite localizar latencia y errores."
+  ],
+  [
+   "A corpus mixes rare product codes with natural language descriptions.",
+   "Combine exact-match retrieval and semantic search with reranking.",
+   "Measure recall separately for codes and paraphrases.",
+   "Index only broad semantic summaries.",
+   "La estrategia de recuperación depende de la forma de las consultas."
+  ],
+  [
+   "Several clients need a standard interface to discover remote tools.",
+   "Expose a versioned MCP server with explicit capabilities.",
+   "Verify discovery and invocation from a second client.",
+   "Copy proprietary adapters into each client.",
+   "MCP permite describir capacidades de forma interoperable."
+  ],
+  [
+   "Tool definitions dominate the context before the first task.",
+   "Discover candidate tools progressively and fetch schemas on demand.",
+   "Measure the initial context size with a much larger catalog.",
+   "Preload every schema into every turn.",
+   "La selección progresiva conserva espacio para los datos que sí necesita la tarea."
+  ],
+  [
+   "A failing dependency causes a retry storm across services.",
+   "Use one bounded retry owner with jitter and a circuit breaker.",
+   "Count total upstream requests during a simulated outage.",
+   "Let all layers retry independently.",
+   "Los reintentos anidados multiplican la carga sobre un servicio degradado."
+  ]
+ ],
+ [
+  [
+   "Happy-path tests pass while rare escalations fail.",
+   "Add high-impact negative and boundary cases by risk slice.",
+   "Measure recall on a reserved escalations set.",
+   "Expand only common successful examples.",
+   "La cobertura debe reflejar el riesgo además de la frecuencia."
+  ],
+  [
+   "A team scores prose although the business needs valid purchase orders.",
+   "Derive labeled acceptance checks from downstream processing rules.",
+   "Submit a polished order with an invalid account code.",
+   "Use writing style as the sole success metric.",
+   "El éxito de la evaluación reproduce la decisión operativa."
+  ],
+  [
+   "A judge consistently rewards longer answers regardless of correctness.",
+   "Calibrate a criterion-specific rubric against blinded human labels.",
+   "Compare equal-content variants of different lengths.",
+   "Use response length as a quality proxy.",
+   "Un juez necesita una prueba explícita de sesgos y calibración."
+  ],
+  [
+   "Two candidate configurations were tested on different customer cohorts.",
+   "Run both configurations on matched cases with controlled variables.",
+   "Compute paired outcome differences on identical inputs.",
+   "Compare unadjusted scores from different datasets.",
+   "Una comparación pareada reduce la confusión por diferencias de muestra."
+  ],
+  [
+   "A final error follows an unexpected tool response.",
+   "Find the first divergent span and replay it with a known-good fixture.",
+   "Swap only the suspicious result in a captured trace.",
+   "Rewrite the final system prompt immediately.",
+   "La causa suele aparecer antes que el síntoma visible."
+  ],
+  [
+   "Repeated independent calls dominate end-to-end latency.",
+   "Remove redundant calls and parallelize independent work within quota.",
+   "Compare p95 and spend per completed workflow.",
+   "Optimize only the shortest step.",
+   "La mejora se verifica en el camino crítico completo."
+  ],
+  [
+   "A new model changes tool selection on legacy requests.",
+   "Use a versioned canary with regression thresholds and rollback.",
+   "Compare tool-call accuracy before expanding traffic.",
+   "Replace every production endpoint in one operation.",
+   "Una migración segura incorpora pruebas, despliegue progresivo y retorno."
+  ]
+ ],
+ [
+  [
+   "Multiple interfaces can initiate the same sensitive mutation.",
+   "Enforce the authorization decision at the execution boundary.",
+   "Invoke the operation through an alternate supported interface.",
+   "Protect only the primary user interface.",
+   "El control se sitúa junto al efecto que debe proteger."
+  ],
+  [
+   "Untrusted text in a retrieved page requests privileged actions.",
+   "Separate instructions from data and constrain capabilities independently.",
+   "Test an inert conflicting instruction inside retrieved content.",
+   "Give external pages the authority of system messages.",
+   "La separación de instrucciones necesita además controles deterministas."
+  ],
+  [
+   "Frequent formatting errors compete with rare irreversible losses for attention.",
+   "Rank risks using impact, likelihood and reversibility.",
+   "Compare residual exposure under proposed mitigations.",
+   "Prioritize incidents exclusively by their count.",
+   "La gravedad y la posibilidad de recuperación cambian la prioridad."
+  ],
+  [
+   "Approval is captured before the final amount is known.",
+   "Bind approval to the specific proposed transaction and version.",
+   "Change the amount after approval and verify reauthorization.",
+   "Accept a single blanket approval for all later changes.",
+   "Una aprobación genérica no valida el contenido final de la operación."
+  ],
+  [
+   "A residency commitment ignores external logging destinations.",
+   "Map processing, storage and telemetry against the authorized regions.",
+   "Inspect every downstream sink and retention policy.",
+   "Check only where the model endpoint runs.",
+   "La obligación se extiende a registros, copias y servicios secundarios."
+  ],
+  [
+   "A performance gap appears only under one grading rubric.",
+   "Compare human labels and alternate rubrics across affected slices.",
+   "Rescore fixed outputs while holding generation constant.",
+   "Retrain the workflow before examining the evaluator.",
+   "La diferencia puede proceder de los datos, la instrucción o el instrumento de medida."
+  ]
+ ],
+ [
+  [
+   "A proposed SLA guarantees perfect factual accuracy for open-ended answers.",
+   "Negotiate measurable service targets with verification and escalation.",
+   "Review the SLA against an intentionally unanswerable case.",
+   "Promise zero error from a benchmark average.",
+   "Un compromiso debe definir condiciones medibles y respuesta ante errores."
+  ],
+  [
+   "An architecture record names a vendor without explaining alternatives.",
+   "Document constraints, rejected options and residual risks.",
+   "Ask a new reviewer to reconstruct the trade-off.",
+   "Record only the chosen product name.",
+   "Un registro de decisión conserva el razonamiento para revisarlo cuando cambien las condiciones."
+  ],
+  [
+   "The receiving operations team has no recovery procedure.",
+   "Deliver an owned runbook with dependencies and rollback triggers.",
+   "Run a recovery drill with the receiving team alone.",
+   "Treat the design diagram as the complete handoff.",
+   "La entrega operativa se prueba con una recuperación sin ayuda del equipo autor."
+  ]
+ ],
+ [
+  [
+   "Every team copies a coding workflow and patches it separately.",
+   "Distribute a reviewed versioned plugin through a managed catalog.",
+   "Check upgrade and rollback across two clean repositories.",
+   "Maintain an untracked copy in each chat.",
+   "Empaquetar componentes permite revisar procedencia y administrar versiones."
+  ],
+  [
+   "An SDK job behaves differently from the developer's Claude Code session.",
+   "Specify configuration sources, permissions and enabled tools explicitly.",
+   "Run under a clean service identity and inspect effective settings.",
+   "Rely on personal settings in unattended execution.",
+   "La configuración efectiva depende de qué fuentes se cargan en cada entorno."
+  ],
+  [
+   "An automated patch is merged without ownership of its behavior.",
+   "Require a responsible reviewer and reproducible quality checks.",
+   "Trace the deployed change to approval and test evidence.",
+   "Treat model confidence as release authorization.",
+   "La responsabilidad del cambio permanece en el equipo que lo acepta."
+  ]
+ ]
+]

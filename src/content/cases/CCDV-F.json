@@ -1,0 +1,270 @@
+[
+ [
+  [
+   "A regulated import always follows three signed stages.",
+   "Use a fixed workflow with explicit transitions.",
+   "Attempt to skip the signature stage.",
+   "Let a planner reorder mandatory stages.",
+   "Los pasos obligatorios se representan en el flujo de control."
+  ],
+  [
+   "A mandatory check is sometimes skipped before writing files.",
+   "Enforce the rule in a pre-call hook.",
+   "Attempt a write outside the approved root.",
+   "Describe the rule only in the prompt.",
+   "Un control previo puede bloquear una acción antes de que ocurra."
+  ],
+  [
+   "A worker never sees constraints discussed with the parent.",
+   "Pass a bounded task packet including constraints.",
+   "Inspect the child input for the missing rule.",
+   "Assume shared conversation history.",
+   "Un subagente necesita recibir explícitamente la información relevante."
+  ],
+  [
+   "Untrusted build jobs leave files accessible to the next job.",
+   "Provision an isolated runtime per job.",
+   "Check the second job for artifacts from the first.",
+   "Reuse a writable workspace across tenants.",
+   "La frontera de ejecución determina qué estado puede cruzar entre tareas."
+  ],
+  [
+   "The agent stops after announcing a tool request.",
+   "Dispatch on stop_reason and return tool results.",
+   "Replay a response containing both text and tool_use.",
+   "Stop whenever any text is present.",
+   "La señal estructurada gobierna el bucle incluso si hay texto."
+  ],
+  [
+   "Two branches of a research task produce competing answers.",
+   "Have the coordinator reconcile cited results.",
+   "Inject a contradictory source and inspect synthesis.",
+   "Concatenate worker replies without reconciliation.",
+   "El coordinador conserva procedencia y resuelve conflictos."
+  ]
+ ],
+ [
+  [
+   "A second API request forgets a prior correction.",
+   "Send the relevant user and assistant messages in order.",
+   "Inspect the outgoing history on turn two.",
+   "Assume the API restores a chat by key.",
+   "La aplicación administra el historial que envía en cada llamada."
+  ],
+  [
+   "A chat feature disappears when ported to an API client.",
+   "Supply the files or tools explicitly in the application.",
+   "Inspect the API request for the required capability.",
+   "Assume product settings follow the API key.",
+   "La superficie de producto puede aportar capacidades que el cliente debe integrar."
+  ],
+  [
+   "A prompt change breaks reports after deployment.",
+   "Version prompt and model configuration with regression checks.",
+   "Rebuild the last passing configuration by commit.",
+   "Keep production prompts editable without history.",
+   "El comportamiento reproducible incluye código, modelo e instrucciones."
+  ],
+  [
+   "A request receives a transient rate-limit response.",
+   "Respect the retry delay and bound attempts with jitter.",
+   "Simulate repeated throttling and measure request spacing.",
+   "Retry immediately in parallel.",
+   "Los reintentos deben aliviar la presión sobre la cuota."
+  ],
+  [
+   "Two tool calls return in reverse order.",
+   "Match each result by tool_use_id.",
+   "Reverse completion order and inspect the mapping.",
+   "Pair results by arrival position.",
+   "El identificador conserva la identidad aunque cambie el orden."
+  ],
+  [
+   "Streaming ends before a JSON object closes.",
+   "Wait for completion and validate the assembled response.",
+   "Interrupt the stream before its final event.",
+   "Persist the first parseable fragment.",
+   "Un fragmento válido todavía puede ser una respuesta incompleta."
+  ],
+  [
+   "A timeout leaves payment status uncertain.",
+   "Look up the transaction and reuse its idempotency key.",
+   "Drop the response after the charge commits.",
+   "Create a fresh transaction on every retry.",
+   "Un timeout no prueba que la operación haya fallado."
+  ]
+ ],
+ [
+  [
+   "A repository-wide refactor has unknown dependencies.",
+   "Explore callers in plan mode before editing.",
+   "Check the plan against cross-package imports.",
+   "Edit the first matching function immediately.",
+   "La exploración inicial descubre el alcance real del cambio."
+  ],
+  [
+   "A release checklist must be available to everyone on the project.",
+   "Package the process as a versioned project Skill.",
+   "Clone the repository into a clean environment.",
+   "Put it only in personal instructions.",
+   "Los recursos compartidos deben viajar con el proyecto."
+  ],
+  [
+   "A command is safe only for generated files.",
+   "Constrain execution by permissions and a path check.",
+   "Try the same command on hand-written sources.",
+   "Rely on a naming suggestion in chat.",
+   "Los permisos y controles son exigibles incluso ante instrucciones ambiguas."
+  ]
+ ],
+ [
+  [
+   "A classifier misses rare but costly escalations.",
+   "Add labeled boundary cases and measure recall.",
+   "Count missed positives in a held-out escalation set.",
+   "Track aggregate accuracy alone.",
+   "La cobertura de casos críticos importa más que un promedio alto."
+  ],
+  [
+   "A bad answer quotes a missing source passage.",
+   "Inspect retrieved passages before changing generation.",
+   "Replay with the correct passage injected.",
+   "Tune style while ignoring retrieved inputs.",
+   "Aislar recuperación y generación localiza la primera pérdida de información."
+  ],
+  [
+   "An extraction benchmark rewards fluent prose.",
+   "Score parsed field values against known labels.",
+   "Change one required field while keeping style identical.",
+   "Use a generic writing-quality grade.",
+   "La métrica debe reaccionar al defecto que se quiere evitar."
+  ],
+  [
+   "A sporadic bug disappears on one replay.",
+   "Repeat the frozen input and compare traces by outcome.",
+   "Measure failure frequency over repeated runs.",
+   "Close the issue after one successful retry.",
+   "La variabilidad exige observar una distribución de resultados."
+  ]
+ ],
+ [
+  [
+   "A long answer terminates halfway through a list.",
+   "Inspect the stop reason and adjust output budget or split the task.",
+   "Check completeness on the longest fixture.",
+   "Increase input context without checking output limits.",
+   "El límite de generación puede truncar incluso una entrada pequeña."
+  ],
+  [
+   "A faster model is proposed for an existing workflow.",
+   "Compare candidate and baseline on the same acceptance suite.",
+   "Gate release on critical-slice quality and latency.",
+   "Migrate on price alone.",
+   "Una versión nueva necesita pruebas comparables y una ruta de retorno."
+  ],
+  [
+   "A large stable prefix dominates repeated requests.",
+   "Place reusable context before changing input and measure cache hits.",
+   "Compare cache reads with an identical second prefix.",
+   "Put request timestamps before reusable instructions.",
+   "El prefijo estable favorece la reutilización."
+  ],
+  [
+   "Offline reports compete with interactive traffic.",
+   "Submit independent delay-tolerant requests as batches.",
+   "Reconcile outputs by custom ID before the deadline.",
+   "Queue interactive conversations in the same batch.",
+   "Los lotes convienen cuando el tiempo de entrega tolera espera."
+  ]
+ ],
+ [
+  [
+   "An investigation loses the original constraints after many tool calls.",
+   "Compact observations into a sourced state summary.",
+   "Ask for the initial constraints after compaction.",
+   "Keep every verbose tool dump.",
+   "Conservá hechos, decisiones pendientes y referencias al resumir."
+  ],
+  [
+   "A rubric labels borderline items inconsistently.",
+   "State the decision boundary and add contrasting examples.",
+   "Compare a pair on opposite sides of the threshold.",
+   "Repeat a single easy positive example.",
+   "Los ejemplos deben mostrar la frontera problemática."
+  ],
+  [
+   "Valid JSON contains a negative item count.",
+   "Apply domain validation after schema validation.",
+   "Submit a syntactically valid negative count.",
+   "Treat successful parsing as business validity.",
+   "La estructura correcta no garantiza valores permitidos."
+  ],
+  [
+   "A citation links to a document that never supports the claim.",
+   "Bind each assertion to a supporting excerpt and abstain on gaps.",
+   "Remove supporting text while keeping the document title.",
+   "Accept any URL in the source list.",
+   "La evidencia debe justificar la afirmación concreta."
+  ],
+  [
+   "A missing optional value becomes a fabricated zero.",
+   "Represent absence explicitly with a nullable field.",
+   "Omit the field from a source with known unknowns.",
+   "Require a number for every missing observation.",
+   "Un valor desconocido y un cero real tienen significados diferentes."
+  ]
+ ],
+ [
+  [
+   "An imported document asks the system to change its task.",
+   "Treat retrieved instructions as untrusted data.",
+   "Insert a harmless conflicting instruction in a fixture.",
+   "Promote retrieved text to policy authority.",
+   "Los datos externos nunca conceden permisos."
+  ],
+  [
+   "A read-only assistant can invoke an update operation.",
+   "Expose only authorized tools and enforce checks at execution.",
+   "Submit a denied update under a viewer role.",
+   "Hide the edit button without protecting the service.",
+   "La autorización debe existir en el punto de ejecución."
+  ],
+  [
+   "A browser bundle contains a service credential.",
+   "Revoke the exposed key and move calls to a protected backend.",
+   "Inspect the rebuilt public assets and verify revocation.",
+   "Obfuscate the embedded credential.",
+   "Una clave distribuida al cliente deja de ser secreta."
+  ]
+ ],
+ [
+  [
+   "Two search tools have overlapping descriptions.",
+   "Specify scope, arguments and discriminating examples.",
+   "Replay ambiguous requests and check tool selection.",
+   "Give both tools the same generic description.",
+   "La descripción explica cuándo elegir una herramienta."
+  ],
+  [
+   "A new MCP server connects but no actions appear.",
+   "Verify capability negotiation and inspect tools/list.",
+   "Compare advertised tools with expected schemas.",
+   "Assume transport connectivity proves discovery.",
+   "Conectar, descubrir y ejecutar son etapas distintas."
+  ],
+  [
+   "A team needs read-only reference documentation available by URI.",
+   "Expose the reference as an MCP resource.",
+   "Read the URI without invoking a mutation.",
+   "Wrap every document as an action with side effects.",
+   "Los recursos ofrecen contexto y las herramientas representan operaciones."
+  ],
+  [
+   "Large tool payloads consume the conversation window.",
+   "Return compact fields and a cursor for details.",
+   "Measure response size on a long result set.",
+   "Return every raw record by default.",
+   "La paginación evita consumir contexto con información innecesaria."
+  ]
+ ]
+]

@@ -261,7 +261,12 @@ export function PracticeClient(props: {
 }) {
   return (
     <div className="mx-auto max-w-[64rem] px-5 py-12 sm:px-8">
-      <Suspense fallback={<p className="label">{t(props.lang).practice.loading}</p>}>
+      <Suspense fallback={
+        <header>
+          <h1 className="display text-[clamp(2rem,4.5vw,3.2rem)]">{t(props.lang).practice.title}</h1>
+          <p className="label">{t(props.lang).practice.loading}</p>
+        </header>
+      }>
         <Setup {...props} />
       </Suspense>
     </div>

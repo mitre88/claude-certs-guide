@@ -1,0 +1,236 @@
+[
+ [
+  [
+   "A worker emits text plus a pending tool request and the loop exits.",
+   "Branch on stop_reason and append results for every requested tool.",
+   "Replay a mixed text and tool response through the next turn.",
+   "Treat the presence of text as the end of the task.",
+   "La señal de parada distingue una solicitud de herramienta del final del turno."
+  ],
+  [
+   "Independent investigators duplicate work and ignore gaps.",
+   "Have a coordinator assign coverage and synthesize findings.",
+   "Check coverage when one specialist returns incomplete evidence.",
+   "Let specialists self-assign the same backlog.",
+   "El coordinador mantiene la visión global y puede solicitar otra ronda."
+  ],
+  [
+   "A spawned worker cannot retrieve the case identifier.",
+   "Include the identifier and required references in its task packet.",
+   "Inspect the worker context at launch.",
+   "Assume automatic inheritance of the parent transcript.",
+   "La delegación requiere contexto explícito y herramientas disponibles."
+  ],
+  [
+   "A report is finalized without the required verification.",
+   "Enforce a verified-state precondition on finalization.",
+   "Attempt finalization with no verification record.",
+   "Depend on a reminder at the end of the prompt.",
+   "Las secuencias obligatorias se controlan desde el programa."
+  ],
+  [
+   "Tools return dates in incompatible time zones.",
+   "Normalize successful results at a post-tool boundary.",
+   "Compare equivalent timestamps from two tools.",
+   "Ask each downstream worker to infer the zone.",
+   "Un adaptador común normaliza la información antes de reutilizarla."
+  ],
+  [
+   "Independent source checks wait on each other unnecessarily.",
+   "Run independent branches concurrently and join before synthesis.",
+   "Measure overlapping spans and a single synthesis barrier.",
+   "Serialize unrelated reads by default.",
+   "El paralelismo sirve donde no hay dependencias de datos."
+  ],
+  [
+   "Two alternative investigations must share a starting point without interference.",
+   "Fork from the agreed checkpoint into separate contexts.",
+   "Change one branch and inspect the untouched sibling.",
+   "Resume both alternatives into one evolving transcript.",
+   "Reanudar continúa una línea de trabajo y bifurcar permite comparar hipótesis."
+  ],
+  [
+   "A crash loses the list of completed research assignments.",
+   "Persist a manifest with completed artifacts and pending tasks.",
+   "Restart mid-run and check which branches repeat.",
+   "Keep assignment status only in a worker conversation.",
+   "Un manifiesto duradero evita desperdiciar resultados y repetir efectos."
+  ]
+ ],
+ [
+  [
+   "Two lookup actions are routinely confused.",
+   "Differentiate their names, selection rules and input examples.",
+   "Compare tool choice on two nearly identical requests.",
+   "Duplicate a generic lookup description.",
+   "Los límites de cada herramienta deben resultar claros al elegirla."
+  ],
+  [
+   "Permission denial triggers an endless retry.",
+   "Return a structured permission error with a non-retryable flag.",
+   "Compare recovery for a timeout and an authorization denial.",
+   "Encode every failure as a generic transient error.",
+   "El tipo de error permite decidir entre corregir, reintentar y escalar."
+  ],
+  [
+   "A verifier can modify the very records it audits.",
+   "Grant a scoped read-only verification action.",
+   "Inspect the verifier's exposed tools for mutations.",
+   "Share the complete administrative tool set.",
+   "La disponibilidad de herramientas se diseña por función."
+  ],
+  [
+   "A shared MCP integration works only on its author's laptop.",
+   "Commit project configuration with environment references.",
+   "Connect from a fresh clone using local credentials.",
+   "Leave the server definition only in personal configuration.",
+   "La configuración de proyecto se comparte y los secretos se resuelven localmente."
+  ],
+  [
+   "An exact text fragment must be found across unknown file names.",
+   "Search contents with Grep and read only relevant matches.",
+   "Plant the fragment in an unexpectedly named file.",
+   "Search file names alone with Glob.",
+   "Glob selecciona rutas y Grep ubica contenido dentro de archivos."
+  ],
+  [
+   "A catalog is fetched in full before every action.",
+   "Expose discoverable resources and retrieve selected entries by URI.",
+   "Measure bytes loaded for a single requested record.",
+   "Bundle the whole catalog into an action description.",
+   "La consulta progresiva evita saturar el contexto con datos de referencia."
+  ]
+ ],
+ [
+  [
+   "A repository convention exists only for one developer.",
+   "Place common guidance in project CLAUDE.md and import focused modules.",
+   "Open a clean checkout under another account.",
+   "Store team rules exclusively under the user home.",
+   "La ubicación define el alcance y las importaciones ayudan a modularizar."
+  ],
+  [
+   "A repeatable review should run with isolated context and limited tools.",
+   "Define a project Skill with a forked context and a tool allowlist.",
+   "Check review context and available actions on invocation.",
+   "Add the entire review procedure to every general prompt.",
+   "Un Skill puede aislar un procedimiento y restringir sus capacidades."
+  ],
+  [
+   "Database conventions distract frontend-only tasks.",
+   "Scope a rule to the relevant migration paths.",
+   "Compare rule loading for SQL and UI edits.",
+   "Load every rule globally for every file.",
+   "El alcance por ruta reduce instrucciones irrelevantes."
+  ],
+  [
+   "A proposed change spans multiple packages with unclear ownership.",
+   "Inspect dependencies in plan mode before implementing.",
+   "Verify the proposed scope against consumers of the package.",
+   "Begin broad edits from the first matching file.",
+   "Las decisiones de arquitectura requieren exploración antes de modificar."
+  ],
+  [
+   "Generated patches still miss a subtle boundary condition.",
+   "Provide a failing example and iterate against a focused test.",
+   "Run the boundary fixture and its neighboring valid input.",
+   "Repeat a general request for better quality.",
+   "Un par de ejemplos cercanos aclara exactamente el comportamiento esperado."
+  ],
+  [
+   "Unattended code review waits for interactive input.",
+   "Use noninteractive execution with bounded turns and structured output.",
+   "Run with no terminal and validate the machine-readable report.",
+   "Launch an interactive session inside the pipeline.",
+   "Un proceso de CI necesita límites, permisos explícitos y una salida que otro proceso pueda interpretar."
+  ]
+ ],
+ [
+  [
+   "A review flags valid formatting differences as defects.",
+   "Define actionable defects and exclude cosmetic variation.",
+   "Measure false positives on approved format variants.",
+   "Request every possible improvement indiscriminately.",
+   "Un criterio observable mejora la precisión y evita ruido."
+  ],
+  [
+   "Ambiguous headings are inconsistently classified.",
+   "Provide contrasting labeled examples of the ambiguous forms.",
+   "Evaluate an unseen near-boundary heading.",
+   "Supply only unambiguous examples.",
+   "Los ejemplos más útiles se concentran en la ambigüedad."
+  ],
+  [
+   "Records missing dates acquire invented values.",
+   "Use a constrained schema with nullable dates and explicit selection.",
+   "Extract a record with no source date and inspect null handling.",
+   "Require a nonempty date regardless of evidence.",
+   "Forzar la estructura nunca debe obligar a inventar un dato."
+  ],
+  [
+   "A parsed total disagrees with its line items.",
+   "Return the precise validation error for a bounded correction.",
+   "Inject an arithmetic inconsistency and check the corrected result.",
+   "Repeat the same request without feedback.",
+   "La validación semántica detecta errores que el esquema no puede expresar."
+  ],
+  [
+   "A nightly batch has a few failed entries.",
+   "Reconcile by custom ID and resubmit only retryable failures.",
+   "Shuffle batch output and count repeated successful records.",
+   "Replay the entire batch whenever one item fails.",
+   "Los lotes se reconcilian por identidad, sin suponer un orden de llegada."
+  ],
+  [
+   "A generator systematically approves its own mistakes.",
+   "Run an independent reviewer with a separate context and rubric.",
+   "Seed a plausible defect and compare independent detection.",
+   "Ask the original chain to confirm its prior conclusion.",
+   "Una revisión independiente reduce el anclaje en la primera respuesta."
+  ]
+ ],
+ [
+  [
+   "Early constraints disappear in a long case history.",
+   "Maintain a compact sourced ledger of binding facts.",
+   "Ask for an early constraint after several large tool results.",
+   "Retain verbose logs without extracting commitments.",
+   "Una lista de hechos críticos protege decisiones durante la compactación."
+  ],
+  [
+   "A customer explicitly requests human intervention.",
+   "Honor the request and hand off context and unresolved issues.",
+   "Check that the next action initiates a human handoff.",
+   "Require several more automated attempts first.",
+   "La petición explícita de una persona es una señal de escalamiento."
+  ],
+  [
+   "A failed data source appears as evidence of no matching records.",
+   "Return partial status with failure cause and missing coverage.",
+   "Simulate an unreachable source alongside a true empty result.",
+   "Convert every error to an empty array.",
+   "Una fuente inaccesible no permite concluir que no haya evidencia."
+  ],
+  [
+   "Exploration of a large repository repeatedly forgets prior findings.",
+   "Keep a short file map with symbol locations and open questions.",
+   "Resume from the map without rereading every file.",
+   "Append whole directories to the working context.",
+   "Una bitácora compacta permite volver al fragmento exacto cuando haga falta."
+  ],
+  [
+   "High-confidence outputs still contain errors on one document type.",
+   "Calibrate per field and audit stratified high-confidence samples.",
+   "Compare labeled error rates across document types.",
+   "Review only the least confident outputs.",
+   "Sin muestreo entre resultados aceptados es difícil detectar sobreconfianza."
+  ],
+  [
+   "Two credible reports disagree on the same metric.",
+   "Preserve both figures with collection dates and source attribution.",
+   "Compare periods and definitions before reconciling values.",
+   "Average the figures and drop their provenance.",
+   "La fecha y el método pueden explicar una diferencia aparente."
+  ]
+ ]
+]

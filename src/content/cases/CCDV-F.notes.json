@@ -1,0 +1,42 @@
+[
+ [
+  "Un flujo fijo facilita auditoría si las fases se conocen de antemano. Un agente decide cómo investigar con base en observaciones. Compara un bucle propio, un arnés con Agent SDK y un entorno administrado según aislamiento, persistencia y responsabilidad operativa.",
+  "Define funciones, instrucciones y herramientas por agente. Un hook previo decide si una llamada está permitida. Uno posterior normaliza el resultado. Coloca el control obligatorio en código y registra su decisión.",
+  "Lee una traza en orden. Revisa el motivo de parada, el resultado devuelto, el contexto disponible para el subagente y qué estado sobrevivió al turno anterior. Busca la primera transición que contradiga el diseño."
+ ],
+ [
+  "En Messages API separa instrucciones de sistema y mensajes por rol. Distingue bloques de texto, imagen, razonamiento y herramientas. Conserva el identificador de cada invocación. En streaming acumula bloques hasta el evento terminal y verifica stop_reason. Para trabajo independiente sin respuesta inmediata evalúa lotes.",
+  "Dibuja qué cruza la frontera de la aplicación. El cliente controla historial, archivos enviados, permisos y validación del resultado. Una capacidad presente en una interfaz de chat debe estar integrada explícitamente en el cliente programático.",
+  "Registra conjuntamente versión del modelo, prompt, CLAUDE.md, settings.json y dependencias de plugins. Compara los valores efectivos en desarrollo y CI antes de atribuir el cambio al modelo.",
+  "Un 400 exige revisar la solicitud. Un 429 indica límite y un 529 sobrecarga. En un timeout verifica primero posibles efectos. Para Files API valida tipo de archivo, procesamiento y bloque compatible. Un flujo iniciado correctamente aún puede terminar con error."
+ ],
+ [
+  "Compara sesiones en CLI, escritorio, IDE, web y móvil por entorno, archivos y permisos efectivos. Revisa la jerarquía de CLAUDE.md, las reglas de settings.json, los modos de permisos y la diferencia entre ejecución interactiva, salida no interactiva y streaming.",
+  "Elige una regla para convenciones, un Skill para procedimientos, un hook para controles, un subagente para aislar contexto y un comando para invocación explícita. Un plugin distribuye componentes relacionados con sus dependencias."
+ ],
+ [
+  "Construye un conjunto de referencia con positivos, negativos y casos frontera. Usa comprobaciones exactas donde sea posible. Para calidad abierta calibra un juez con etiquetas humanas y conserva aparte una muestra de regresión.",
+  "Distingue una afirmación inventada, un rechazo, una acción omitida, pérdida de contexto y deriva de formato. Compara el mensaje original con el resultado que interpretó la aplicación para detectar fallos de integración."
+ ],
+ [
+  "La ventana de contexto limita la información disponible. El presupuesto de salida limita lo generado. El muestreo introduce variación entre corridas. Evalúa pensamiento adaptativo y nivel de esfuerzo en tareas representativas y compara distribuciones.",
+  "Mide calidad mínima, latencia de cola y costo por resultado aceptado. Antes de una actualización fija una línea base, prueba la nueva versión por segmento y conserva una ruta de retorno compatible.",
+  "Desglosa entrada, generación, escritura y lectura de caché. Un punto de corte único sirve para un prefijo común. Varios puntos separan capas con distinta frecuencia de cambio. En una sesión creciente se puede desplazar el punto de reutilización. Compara con lotes y límites de tokens."
+ ],
+ [
+  "Poda salidas de herramientas que ya no aportan datos. Compacta decisiones y referencias importantes. Aísla exploraciones secundarias y reinicia si el historial contiene premisas que ya no deben influir.",
+  "Coloca la política estable en el sistema y la tarea variable en el mensaje de usuario. Prueba primero instrucciones claras, después uno o varios ejemplos si falla una frontera. Conserva el caso corregido como regresión.",
+  "Restringe campos, tipos y opciones mediante un esquema. Comprueba el resultado y las reglas del negocio antes de actuar. Si existe una respuesta alternativa en texto libre, rechaza contenido inesperado y limita las correcciones automáticas.",
+  "Un conjunto pequeño y estable puede caber completo en el contexto. Si cambia continuamente o es muy grande, recupera pasajes pertinentes. Exige referencias para cada afirmación y una respuesta de ausencia cuando no haya evidencia."
+ ],
+ [
+  "Separa datos externos e instrucciones. Limita qué puede leer el agente, qué puede transmitir y qué acciones requieren revisión. Prueba con información sintética que los controles mantengan las funciones legítimas.",
+  "Define permisos por rol, valida argumentos y aplica un control previo independiente del modelo antes de cada modificación. Si falta autorización, la ejecución se detiene de forma verificable.",
+  "Usa un servicio intermediario para mantener secretos fuera del cliente. Separa entornos y credenciales de administración de las de uso normal. Define rotación, revocación y seguimiento por espacio de trabajo."
+ ],
+ [
+  "Una herramienta necesita propósito, límites, argumentos tipados y errores accionables. Elige si la ejecución corresponde al cliente o al servidor y cuándo pedir aprobación. Recorta el resultado a la evidencia necesaria.",
+  "MCP separa herramientas, recursos y prompts. Compara un proceso local por stdio con un servicio remoto por HTTP. Revisa autenticación, negociación de capacidades, descubrimiento y prueba de invocación antes de distribuir el servidor.",
+  "Usa una herramienta integrada si cubre la acción, una función propia para lógica local, un Skill para un procedimiento reutilizable y MCP cuando varios clientes deban descubrir una integración mantenida por separado."
+ ]
+]

@@ -1,0 +1,42 @@
+[
+ [
+  "Inspecciona stop_reason. Con tool_use conserva el mensaje del asistente, ejecuta las llamadas autorizadas y devuelve cada tool_result con su identificador. Con end_turn finaliza. Un límite de iteraciones protege recursos, pero no indica por sí mismo que la tarea terminó.",
+  "El coordinador reparte tareas sin acotar prematuramente la búsqueda, decide si lanzar ramas paralelas, identifica vacíos y solicita refinamiento. Los especialistas devuelven hallazgos y fuentes con un contrato común. El coordinador resuelve errores y discrepancias.",
+  "Habilita la herramienta de delegación y define qué subagentes pueden invocarse. Entrega instrucciones, antecedentes, referencias y formato de salida. Lanza en el mismo turno ramas independientes. Guarda un manifiesto con tareas y archivos para recuperarte de un cierre.",
+  "Si una verificación debe preceder a un reembolso, el servicio exige una constancia vinculada a la operación. Para escalar a una persona incluye identidad verificada, motivo, acciones intentadas, evidencia y pregunta pendiente.",
+  "Un hook previo puede rechazar una acción que supera el umbral permitido. Un hook posterior adapta formatos de fecha o campos devueltos por proveedores diferentes. Conserva los valores originales cuando sean necesarios para auditoría.",
+  "Divide por documentos o módulos cuando conozcas las unidades independientes. Usa delegación dinámica si los resultados determinan la siguiente búsqueda. Reserva una pasada transversal para interacciones entre módulos que una revisión local podría omitir.",
+  "Reanuda por identificador cuando el contexto siga siendo válido. Usa una bifurcación para explorar alternativas desde la misma base. Si el repositorio cambió, comprueba los archivos afectados o comienza con un resumen actualizado de hechos y decisiones."
+ ],
+ [
+  "La descripción debe aclarar entradas, resultados y cuándo elegir otra herramienta. Diferencia buscar una cuenta de modificarla. Consolida operaciones similares si la separación introduce ambigüedad y divide las que necesiten permisos distintos.",
+  "Una herramienta MCP debe comunicar error, categoría, posibilidad de recuperación y contexto suficiente. Distingue ausencia de resultados, fallo temporal, denegación y regla de negocio. Recupera localmente lo transitorio antes de trasladar un fallo al coordinador.",
+  "Expón a cada subagente el mínimo necesario. Usa selección automática si invocar es opcional, exige una herramienta cuando el resultado requiere una llamada y fija una concreta para una fase obligatoria. Una verificación frecuente puede merecer una herramienta limitada de solo lectura.",
+  "Distingue .mcp.json de proyecto y la configuración de usuario en ~/.claude.json. Referencia secretos por entorno. Comprueba descubrimiento de múltiples servidores y calidad de descripciones. Los recursos permiten consultar catálogos sin descargar todos los registros.",
+  "Glob localiza rutas y Grep busca por contenido. Read permite examinar un intervalo. Edit necesita una coincidencia inequívoca. Write reemplaza el contenido. Usa Bash para operaciones de terminal cuando no haya una herramienta específica más adecuada."
+ ],
+ [
+  "Distingue preferencias personales, reglas compartidas del repositorio e instrucciones por directorio. Usa @import para modularizar, /memory para diagnosticar qué se cargó y permisos o hooks para imponer restricciones.",
+  "Los comandos de proyecto en .claude/commands se comparten con el repositorio. Un Skill en .claude/skills agrupa instrucciones y recursos. Configura argument-hint para los argumentos, allowed-tools para el acceso y context: fork cuando la tarea necesite aislamiento.",
+  "Organiza convenciones en .claude/rules y aplica patrones paths a las rutas pertinentes. Una regla de pruebas puede cubrir archivos distribuidos por varios paquetes. Comprueba casos que deben activar la regla y otros que deben quedar fuera.",
+  "Una corrección local con alcance claro admite ejecución directa. Cuando hay decisiones arquitectónicas, varias alternativas o dependencias desconocidas, inspecciona primero y delimita los cambios antes de editar.",
+  "Usa preguntas para descubrir requisitos tácitos. Comparte casos de entrada y salida o una prueba fallida. Agrupa defectos que interactúan y separa las iteraciones independientes para reconocer qué cambio produjo la mejora.",
+  "En CI usa -p para ejecución sin diálogo y --output-format json con --json-schema para resultados estructurados. Limita turnos y presupuesto. Distingue --system-prompt de --append-system-prompt. Separa REVIEW.md de las reglas generales. Una sesión revisora independiente puede contrastar cambios con observaciones previas sin duplicar comentarios."
+ ],
+ [
+  "Define qué constituye un defecto y qué evidencia debe acompañarlo. Separa errores de estilo y fallos funcionales. Compara verdaderos y falsos positivos por categoría antes de automatizar bloqueos.",
+  "Elige ejemplos variados que representen ambigüedades reales. Conserva un formato estable y prueba con variantes inéditas. Si el error proviene de una regla ausente, aclárala antes de ampliar la lista de ejemplos.",
+  "Un esquema limita campos, tipos y valores enumerados. Una herramienta específica puede capturar la respuesta estructurada. Permite null y un indicador de ausencia cuando el documento no contenga el dato requerido.",
+  "Aplica comprobaciones estructurales y semánticas. Un validador como Pydantic puede devolver el campo y el motivo del error. Reintenta con el documento original y una corrección concreta. Una ambigüedad sin evidencia debe pasar a revisión.",
+  "Message Batches conviene para trabajos independientes que toleren demora. Asocia cada entrada a un custom_id, procesa cada resultado por su estado y reenvía únicamente los fallos recuperables. Mantén las dependencias y la conversación interactiva fuera del lote.",
+  "Separa generación, análisis por archivo y revisión transversal. Un segundo contexto examina la evidencia sin heredar la conclusión inicial. Consolida hallazgos repetidos y compara con incidencias abiertas para evitar duplicados."
+ ],
+ [
+  "Extrae hechos persistentes al principio, coloca la petición actual cerca del final y resume por etapas. Una ventana deslizante conserva lo reciente, por lo que requiere otro soporte para decisiones antiguas. Limita esquemas y salidas de herramientas.",
+  "Escala cuando lo pida la persona, falte una política o se exceda la autorización. Si basta aclarar una entidad ambigua, formula una pregunta específica. Un sentimiento negativo aislado no determina la decisión.",
+  "Clasifica el fallo, intenta una recuperación local acotada y propaga causa, tareas afectadas y evidencia parcial. El coordinador decide entre reintentar, buscar otra fuente o entregar con una advertencia de cobertura.",
+  "Empieza con rutas, símbolos y puntos de entrada. Lee fragmentos dirigidos y conserva una bitácora con archivos, hipótesis y referencias. Delega búsquedas extensas en contextos aislados que devuelvan conclusiones trazables.",
+  "Calibra la confianza por campo con datos etiquetados. Envía ambigüedades a revisión y audita una muestra estratificada de resultados supuestamente seguros antes de reducir controles. Separa calidad por tipo documental.",
+  "Asocia cada afirmación con fuente, pasaje, fecha y método. Conserva desacuerdos en vez de ocultarlos al resumir. Separa hechos establecidos, interpretaciones y vacíos. Presenta cifras en tablas y argumentos complejos en prosa."
+ ]
+]

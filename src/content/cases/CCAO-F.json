@@ -1,0 +1,266 @@
+[
+ [
+  [
+   "A grant summary reads like a paper for specialists.",
+   "Specify the reader, decision and length.",
+   "Check whether a trustee can identify the funding decision.",
+   "Give only a scientific persona.",
+   "El destinatario cambia el vocabulario y la decisión que debe quedar clara."
+  ],
+  [
+   "A board pack contains inconsistent totals across chapters.",
+   "Approve one fact table before drafting sections.",
+   "Trace each chapter total to the signed table.",
+   "Draft chapters independently from raw notes.",
+   "Separar extracción, validación y redacción evita propagar errores."
+  ],
+  [
+   "Repeated rewrites still omit a deadline absent from the input.",
+   "Ask for the missing date and mark it unresolved.",
+   "Remove the date and verify that the draft requests it.",
+   "Repeat the prompt with stronger urgency.",
+   "La insistencia no aporta una fecha desconocida."
+  ],
+  [
+   "Two teams interpret “brief” differently.",
+   "Define a word budget and required headings.",
+   "Check both length and section presence.",
+   "Rely on adjectives for formatting.",
+   "Convertí una preferencia ambigua en un criterio medible."
+  ],
+  [
+   "A policy comparison silently merges two editions.",
+   "Extract terms by edition before computing differences.",
+   "Verify a clause that changed in April.",
+   "Summarize both documents as one.",
+   "La secuencia de trabajo debe preservar la versión de cada dato."
+  ],
+  [
+   "An old brainstorming thread keeps influencing a final specification.",
+   "Start a clean thread with the approved brief.",
+   "Look for discarded ideas in the final draft.",
+   "Append new instructions after every abandoned idea.",
+   "Reiniciar resulta útil cuando el contexto contiene decisiones incompatibles."
+  ]
+ ],
+ [
+  [
+   "A fluent answer omits the notice period required by the brief.",
+   "Score each requirement against the source.",
+   "Check the notice clause separately from tone.",
+   "Accept on readability alone.",
+   "La fluidez no mide la cobertura de requisitos."
+  ],
+  [
+   "A market report cites a plausible but unfamiliar survey.",
+   "Open the original survey and locate the claimed result.",
+   "Verify its sample, population and date.",
+   "Ask the same conversation to confirm its citation.",
+   "Una referencia plausible necesita una comprobación independiente."
+  ],
+  [
+   "A draft will become binding customer advice.",
+   "Require accountable specialist approval before release.",
+   "Confirm a named reviewer approved this version.",
+   "Apply the internal brainstorming checklist.",
+   "El costo de equivocarse determina la profundidad de revisión."
+  ],
+  [
+   "Tax line totals disagree by a cent.",
+   "Use a deterministic calculation with stated rounding.",
+   "Recompute a known half-cent example.",
+   "Ask for another approximate total in prose.",
+   "Para importes exactos se ejecuta un cálculo reproducible."
+  ],
+  [
+   "A CSV export loses leading zeros in account IDs.",
+   "Define identifiers as strings in the export contract.",
+   "Round-trip 0012 through the downstream importer.",
+   "Treat any digit sequence as a quantity.",
+   "El formato es correcto si conserva la semántica al importarlo."
+  ],
+  [
+   "One executive quote is attributed to two speakers.",
+   "Reconcile the quote with the time-coded transcript.",
+   "Locate its speaker and timestamp.",
+   "Pick the attribution repeated most often.",
+   "Una contradicción exige volver al registro primario."
+  ],
+  [
+   "A recommendation ignores an underserved region.",
+   "Audit omissions across geographic groups.",
+   "Compare source coverage and error rates by region.",
+   "Inspect only the largest market.",
+   "El promedio puede esconder una omisión sistemática."
+  ]
+ ],
+ [
+  [
+   "Stock availability changes every hour.",
+   "Read the authorized live inventory source.",
+   "Change stock and check the returned timestamp.",
+   "Rely on a monthly PDF snapshot.",
+   "Elegí la herramienta según la vigencia que exige la decisión."
+  ],
+  [
+   "Simple tagging and complex negotiations have equal budgets.",
+   "Compare tiers on labeled tasks by difficulty.",
+   "Measure quality and cost separately on difficult cases.",
+   "Use maximum effort for every label.",
+   "La opción rentable depende del costo por resultado aceptable."
+  ],
+  [
+   "A fresh chat lacks project-specific vocabulary.",
+   "Provide the approved glossary in project context.",
+   "Open a new project conversation and test a rare term.",
+   "Assume unrelated chats share definitions.",
+   "El contexto disponible depende del espacio y los materiales aportados."
+  ],
+  [
+   "A team needs to refine an interactive chart independently of the chat.",
+   "Create an editable visual artifact.",
+   "Check whether a filter changes the chart without rewriting the report.",
+   "Return a static prose description.",
+   "La capacidad elegida debe permitir la interacción solicitada."
+  ],
+  [
+   "The end of a long policy displaces a crucial exception.",
+   "Extract a compact list of binding exceptions with sources.",
+   "Move the exception and verify the same decision.",
+   "Paste the entire history on every turn.",
+   "La ventana de contexto es limitada y debe reservar espacio para evidencia útil."
+  ]
+ ],
+ [
+  [
+   "A polished proposal reaches clients before pricing review.",
+   "Gate delivery on an approved price sheet.",
+   "Try to release a draft with pending prices.",
+   "Treat drafting as permission to send.",
+   "Generar y autorizar la entrega son etapas independientes."
+  ],
+  [
+   "A process asks Claude to decide contested refunds.",
+   "Delegate evidence gathering and keep disputes with an owner.",
+   "Test a refund outside policy.",
+   "Automate the final exception decision.",
+   "El criterio y la responsabilidad sobre excepciones deben quedar asignados."
+  ],
+  [
+   "Weekly briefs vary by operator.",
+   "Package inputs, procedure and acceptance checks as a reusable Skill.",
+   "Run the same fixture with two operators.",
+   "Pass around screenshots of old conversations.",
+   "Una práctica repetida necesita un procedimiento verificable."
+  ],
+  [
+   "A demo is mistaken for guaranteed accuracy.",
+   "Demonstrate a failure boundary and explain required oversight.",
+   "Ask stakeholders when the workflow must escalate.",
+   "Show only the best demonstration.",
+   "Una demostración útil enseña también los límites de uso."
+  ],
+  [
+   "A blocked source still produces a complete-looking report.",
+   "Add a source-availability checkpoint and partial status.",
+   "Disconnect one input and inspect the status.",
+   "Substitute an older figure without disclosure.",
+   "El estado parcial permite decidir si se puede continuar."
+  ],
+  [
+   "Corrections are lost between analyst and editor.",
+   "Pass a versioned revision log with the approved draft.",
+   "Trace a corrected unit into the released copy.",
+   "Forward only the latest free-form chat.",
+   "La entrega debe incluir los cambios que condicionan la revisión."
+  ],
+  [
+   "A workflow saves drafting time but doubles manual repairs.",
+   "Measure time per accepted deliverable including rework.",
+   "Compare complete cycle time against the manual baseline.",
+   "Optimize only time to first draft.",
+   "La ganancia real incluye revisión y corrección."
+  ]
+ ],
+ [
+  [
+   "Each project conversation needs the same brand constraints.",
+   "Put stable brand rules in project instructions.",
+   "Start a blank project chat and check the banned phrase list.",
+   "Paste rules into just one thread.",
+   "Las instrucciones persistentes definen el comportamiento común."
+  ],
+  [
+   "An outdated handbook outranks the live HR policy.",
+   "Designate the maintained source and retire stale copies.",
+   "Change the canonical page and verify retrieval.",
+   "Accumulate every historical handbook in active knowledge.",
+   "Un conector necesita una fuente vigente y permisos adecuados."
+  ],
+  [
+   "A temporary exception appears in every future answer.",
+   "Move one-off requests to the individual task.",
+   "Run a normal request after an exceptional one.",
+   "Encode the exception as permanent guidance.",
+   "Separá la política duradera de la situación puntual."
+  ],
+  [
+   "Quality fell after three configuration edits.",
+   "Replay a fixed reference set while reverting one change at a time.",
+   "Identify the first version that fails an unchanged case.",
+   "Rewrite every instruction simultaneously.",
+   "Un control estable permite aislar la causa del deterioro."
+  ],
+  [
+   "A shared collection returns documents from another department.",
+   "Scope connector access by team and validate retrieval permissions.",
+   "Query as a user lacking the document grant.",
+   "Depend on a request to ignore private files.",
+   "El acceso a fuentes se limita antes de incorporar su contenido."
+  ]
+ ],
+ [
+  [
+   "A manager wants automatic hiring decisions from short biographies.",
+   "Restrict assistance to organizing job-related evidence for review.",
+   "Verify who owns the final hiring decision.",
+   "Delegate candidate rejection to a summary.",
+   "Una decisión de alto impacto requiere responsabilidad humana y reglas aplicables."
+  ],
+  [
+   "A writing task includes unnecessary personal identifiers.",
+   "Minimize and redact data before authorized processing.",
+   "Inspect the submitted payload for identifiers.",
+   "Remove sensitive fields only from the final prose.",
+   "La protección empieza antes del envío."
+  ],
+  [
+   "A team wants to reuse a licensed report externally.",
+   "Verify rights and internal disclosure rules before distribution.",
+   "Check the license for external reuse.",
+   "Treat paraphrasing as automatic permission.",
+   "La reformulación no concede derechos adicionales."
+  ],
+  [
+   "An employee wants to paste confidential notes into an unapproved workspace.",
+   "Use an approved environment or stop the transfer.",
+   "Confirm the workspace classification against policy.",
+   "Rely on an informal confidentiality request.",
+   "Validá el entorno y la finalidad del tratamiento."
+  ],
+  [
+   "An assistant can both draft and send company-wide mail.",
+   "Limit access to drafting and require release approval.",
+   "Attempt a send without authorization.",
+   "Enable every available connector action.",
+   "Un borrador reversible tiene un riesgo distinto del envío."
+  ],
+  [
+   "A complaint challenges an AI-assisted recommendation.",
+   "Preserve decision criteria and route to a named reviewer.",
+   "Reconstruct the evidence and accountable decision.",
+   "Discard the source trail after drafting.",
+   "La rendición de cuentas exige evidencia revisable."
+  ]
+ ]
+]
