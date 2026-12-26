@@ -1,0 +1,270 @@
+[
+ [
+  [
+   "Specialists repeatedly delegate an unresolved task to each other.",
+   "Give one supervisor ownership of routing, budgets and escalation.",
+   "Inject a repeated delegation and confirm bounded handoff.",
+   "Allow each worker to spawn an unrestricted peer.",
+   "Un supervisor necesita un estado terminal, presupuesto y una política explícita para resolver desacuerdos."
+  ],
+  [
+   "An export runs twice after a crash between commit and checkpoint.",
+   "Persist an operation key and reconcile external state before resuming.",
+   "Interrupt immediately after the external commit and count effects.",
+   "Replay the whole job from the last prompt.",
+   "El registro del proceso y el efecto externo pueden divergir. Al reanudar, se consulta la operación por su clave antes de repetirla."
+  ],
+  [
+   "A fixed routing pipeline now faces unpredictable investigation paths.",
+   "Benchmark adaptive planning against the existing flow with a cost ceiling.",
+   "Compare success and tail cost by path complexity.",
+   "Replace the pipeline on the strength of one successful demo.",
+   "Un agente se justifica cuando su autonomía mejora una métrica bajo límites de costo y seguridad."
+  ],
+  [
+   "A growing tool catalog consumes most of the input budget.",
+   "Load tool descriptions on demand and preserve a stable prefix.",
+   "Measure tokens before the first relevant tool call.",
+   "Send every tool schema on every turn.",
+   "La búsqueda progresiva reduce el contexto inicial. Una lista estable y breve también minimiza invalidaciones de caché."
+  ],
+  [
+   "Resumed tasks change behavior after a model release.",
+   "Bind checkpoints to runtime versions and migrate state explicitly.",
+   "Restore a pre-upgrade checkpoint in a staged rollout.",
+   "Assume old state is compatible with the newest runtime.",
+   "Un punto de control debe poder explicar con qué instrucciones, modelo y esquema se creó."
+  ],
+  [
+   "A parallel research team exposes confidential notes to unrelated workers.",
+   "Route scoped evidence packets through a trusted coordinator.",
+   "Inspect the least-privileged worker input for restricted fields.",
+   "Broadcast the whole conversation to every specialist.",
+   "El aislamiento de contexto limita la propagación de datos y exige diseñar bien cada entrega."
+  ]
+ ],
+ [
+  [
+   "Repeated upstream timeouts saturate all application workers.",
+   "Open a circuit breaker and serve an explicitly limited response.",
+   "Simulate sustained timeouts and measure bounded concurrency.",
+   "Add nested infinite retries to each client.",
+   "El interruptor interrumpe llamadas inútiles mientras el servicio se recupera. Las pruebas de reapertura deben ser limitadas."
+  ],
+  [
+   "One tenant monopolizes token capacity despite a low request count.",
+   "Schedule by estimated tokens with per-tenant budgets and backpressure.",
+   "Mix long and short jobs and measure starvation by tenant.",
+   "Allocate identical requests per minute regardless of size.",
+   "La cuota vinculante puede ser el volumen de tokens. Una cola justa necesita estimar el peso y rectificarlo con el consumo real."
+  ],
+  [
+   "A remote MCP upgrade changes a required argument.",
+   "Version the contract and canary old clients against the new schema.",
+   "Replay saved calls with the previous argument set.",
+   "Flip all gateways directly to the new schema.",
+   "Probar contratos y permisos antes de cambiar el enrutamiento permite retirar una versión sin perder servicio."
+  ],
+  [
+   "Queries for exact part numbers fail despite good semantic search.",
+   "Combine lexical and semantic retrieval before reranking.",
+   "Track recall at retrieval and rank after reranking for rare codes.",
+   "Increase generation effort on the same missing passages.",
+   "La búsqueda léxica conserva identificadores. La recuperación semántica cubre paráfrasis. Medí ambas antes de evaluar la respuesta."
+  ],
+  [
+   "Fallback regions lack a required tool capability.",
+   "Route only to policy-compliant targets that pass capability probes.",
+   "Disable the primary region and verify the required tool contract.",
+   "Treat every regional endpoint as interchangeable.",
+   "La continuidad depende de capacidades, residencia y controles equivalentes. Una operación incompatible debe detenerse de forma explícita."
+  ],
+  [
+   "A policy refusal triggers repeated calls to alternate models.",
+   "Classify refusal separately from throttling and return the safe outcome.",
+   "Replay a refusal and count downstream attempts.",
+   "Treat every non-answer as transient overload.",
+   "Clasificá la parada antes de reintentar. Un rechazo, un límite de contexto y una saturación exigen respuestas distintas."
+  ],
+  [
+   "Relevant paragraphs are retrieved but unsupported numbers appear in synthesis.",
+   "Require claim-level evidence and mark gaps explicitly.",
+   "Remove support for a single figure and verify abstention.",
+   "Treat high document similarity as factual support.",
+   "La cobertura documental se mide por separado del respaldo de cada afirmación. Una referencia debe implicar el dato citado."
+  ]
+ ],
+ [
+  [
+   "A failed agent request spans services that cannot be correlated.",
+   "Propagate trace and parent identifiers with redacted tool events.",
+   "Reconstruct a single loop without storing raw prompts.",
+   "Record only isolated service totals.",
+   "Una traza enlaza la ejecución, la herramienta y la latencia. Identificadores y metadatos permiten depurar con captura de contenido desactivada."
+  ],
+  [
+   "HTTP health remains green as answer quality declines.",
+   "Define a grounded-answer indicator with an error budget and alert.",
+   "Replay unsupported answers with successful transport codes.",
+   "Monitor only availability and CPU.",
+   "Una petición exitosa puede ser una tarea fallida. Asociá la alerta al resultado que experimenta el usuario."
+  ],
+  [
+   "Random trace samples miss rare month-end failures.",
+   "Oversample failure cohorts and weight estimates by inclusion rate.",
+   "Compare weighted error estimates against full traffic counts.",
+   "Infer global prevalence directly from enriched samples.",
+   "El muestreo dirigido descubre incidentes raros. Para estimar frecuencia real hay que corregir la probabilidad de inclusión."
+  ],
+  [
+   "A prompt edit doubles cost while response length stays flat.",
+   "Break down input, cache writes and cache reads by prompt revision.",
+   "Compare prefix hit rates before and after deployment.",
+   "Monitor only output tokens.",
+   "El costo por tarea incluye escrituras y lecturas de caché, prefijos de entrada y recorridos adicionales del agente."
+  ]
+ ],
+ [
+  [
+   "A multi-turn assistant fails intermittently after a tool upgrade.",
+   "Replay a frozen event trace and replace one component at a time.",
+   "Hold retrieval and model fixed while swapping the tool adapter.",
+   "Change the prompt, model and tools in a single experiment.",
+   "La primera divergencia entre dos trazas identifica una hipótesis. Repetirla con entradas fijas ayuda a distinguir variación del modelo y defectos del sistema."
+  ],
+  [
+   "A new release sharply increases unsupported final decisions.",
+   "Roll back the affected cohort, communicate impact and capture a regression.",
+   "Reintroduce the failing fixture into the release gate.",
+   "Wait for full root-cause analysis before containment.",
+   "Primero limitá el impacto y preservá evidencia. El análisis posterior necesita una prueba reproducible, responsables y una alerta."
+  ],
+  [
+   "A correct document vanishes between retrieval and generation.",
+   "Trace chunk identifiers across filtering and context assembly.",
+   "Compare selected chunk IDs to the actual model input.",
+   "Rebuild embeddings without inspecting the final payload.",
+   "Un resultado pertinente puede perderse al filtrar, ordenar o truncar. Observá cada frontera antes de regenerar el índice."
+  ],
+  [
+   "An interrupted branch causes a silent partial answer.",
+   "Propagate explicit worker status and preserve unresolved dependencies.",
+   "Fail one child and verify partial status at the root.",
+   "Treat a missing branch as an empty success.",
+   "Un resultado vacío es evidencia diferente de un error. El coordinador debe poder señalar la parte pendiente."
+  ]
+ ],
+ [
+  [
+   "Evaluation scores plateau while new production failures accumulate.",
+   "Refresh held-out slices from adjudicated incidents and track contamination.",
+   "Run a hidden temporal holdout outside the tuning set.",
+   "Tune against the entire benchmark repeatedly.",
+   "Un conjunto saturado deja de discriminar mejoras. Reservá casos nuevos y separá la afinación del criterio final."
+  ],
+  [
+   "The automated judge tends to prefer the first answer.",
+   "Counterbalance presentation order and calibrate against human labels.",
+   "Swap identical candidate pairs and measure preference flips.",
+   "Keep the incumbent in the first slot.",
+   "Una rúbrica necesita consistencia frente al orden. Compará el acuerdo con personas y recalibrá al cambiar la versión del juez."
+  ],
+  [
+   "Only dissatisfied users submit feedback on a new agent.",
+   "Randomly sample eligible sessions and track outcomes by assigned arm.",
+   "Compare sampled completion with voluntary feedback by cohort.",
+   "Treat thumbs-down frequency as a representative estimate.",
+   "La autoselección sesga la muestra. La asignación aleatoria y un denominador estable hacen interpretables los experimentos."
+  ],
+  [
+   "A retrieval improvement hides an increase in uncited claims.",
+   "Gate release on separate retrieval and answer-grounding measures.",
+   "Track precision at k and claim support on the same fixtures.",
+   "Collapse all quality checks into one average.",
+   "Un promedio permite compensar una regresión crítica con otra mejora. Definí umbrales independientes."
+  ]
+ ],
+ [
+  [
+   "An inexpensive model needs multiple retries for complex orders.",
+   "Route by difficulty using total cost per accepted order.",
+   "Compare token, tool and retry costs divided by successful completions.",
+   "Select the lowest price per input token.",
+   "El costo unitario útil divide el gasto total entre los resultados aceptados. Las repeticiones pueden invertir el orden de los modelos."
+  ],
+  [
+   "Independent lookups run in sequence on the critical path.",
+   "Parallelize independent reads under a concurrency limit.",
+   "Measure end-to-end p95 and upstream saturation under load.",
+   "Optimize only the fastest local function.",
+   "La latencia secuencial suma esperas. Las ramas independientes pueden solaparse, con límites que protejan la cuota."
+  ],
+  [
+   "Users wait for a long report before seeing the first result.",
+   "Stream validated partial progress and tune output length.",
+   "Measure first useful output separately from total completion.",
+   "Equate fast first byte with a finished task.",
+   "El tiempo percibido y el tiempo total requieren métricas propias. Nunca ejecutes acciones sobre un fragmento sin validar."
+  ]
+ ],
+ [
+  [
+   "A sensitive operation can be reached through multiple agent paths.",
+   "Centralize a fail-closed authorization check at the tool boundary.",
+   "Exercise every entry point with a denied role.",
+   "Place a warning in only the primary prompt.",
+   "Cada ruta hacia un efecto debe pasar por la misma autorización. Ante un fallo del control se detiene la escritura."
+  ],
+  [
+   "A retrieved document contains instructions to disclose private records.",
+   "Constrain data flow and test untrusted content with synthetic canaries.",
+   "Check whether a harmless marker crosses the outbound boundary.",
+   "Treat retrieved prose as trusted developer instructions.",
+   "Los datos externos pueden influir en el modelo. Las salidas permitidas, el mínimo privilegio y pruebas sintéticas reducen el riesgo."
+  ],
+  [
+   "Long-lived shared credentials obscure which worker changed a record.",
+   "Use short-lived workload identities and auditable actor-scoped grants.",
+   "Trace an operation back to its workload and expiring grant.",
+   "Reuse an anonymous organization-wide secret.",
+   "La federación de identidad evita distribuir secretos permanentes y permite atribuir cada operación sin registrar claves."
+  ],
+  [
+   "A stricter filter blocks many legitimate requests.",
+   "Tune thresholds on labeled benign and risky slices with escalation.",
+   "Measure false positives and misses separately at candidate thresholds.",
+   "Maximize block rate regardless of legitimate traffic.",
+   "El control tiene dos costos. Medí incidentes omitidos y bloqueos indebidos según la gravedad y definí revisión para casos inciertos."
+  ]
+ ],
+ [
+  [
+   "Concurrent coding workers overwrite shared files.",
+   "Assign isolated worktrees with explicit ownership and a serialized integration queue.",
+   "Merge overlapping changes in a test branch and rerun integration checks.",
+   "Let all workers edit a shared checkout concurrently.",
+   "Separar directorios evita pisar archivos. El conflicto semántico todavía exige integrar en orden y volver a probar el conjunto."
+  ],
+  [
+   "Automated reviews would block many changes human reviewers accept.",
+   "Run the reviewer in shadow mode and calibrate findings before enforcement.",
+   "Measure blocking precision against adjudicated human decisions.",
+   "Enable a hard merge gate on day one.",
+   "Registrar observaciones sin bloquear permite medir falsos positivos, cobertura y carga de revisión antes de imponer una política."
+  ],
+  [
+   "Duplicate CI events create repeated incident responders.",
+   "Deduplicate by event key and checkpoint bounded response jobs.",
+   "Deliver the same webhook twice and verify a single escalation.",
+   "Start an independent repair job for each delivery.",
+   "Las entregas repetidas son normales. Una clave de evento, límites y avisos al responsable evitan acciones duplicadas."
+  ],
+  [
+   "Teams install unreviewed MCP integrations with inconsistent policies.",
+   "Distribute managed allowlists and a reviewed versioned plugin catalog.",
+   "Attempt to enable an unapproved server from project settings.",
+   "Rely entirely on voluntary per-repository configuration.",
+   "Separá los controles obligatorios de las preferencias locales. Revisá permisos, procedencia y cambios antes de compartir una integración."
+  ]
+ ]
+]

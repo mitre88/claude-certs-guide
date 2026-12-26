@@ -1,0 +1,43 @@
+[
+ [
+  "Divide una investigación en ramas independientes y reserva para el supervisor la asignación, la integración y la resolución de desacuerdos. Entrega a cada trabajador los datos mínimos. Una dependencia entre ramas obliga a sincronizar o rediseñar el reparto. Si hay tres tareas paralelas de 2, 4 y 7 segundos, la integración comienza a partir del segundo 7, más la coordinación.",
+  "Un checkpoint debe identificar tarea, versión de esquema, estado confirmado, efectos ya realizados y próxima transición. Antes de reanudar, comprueba si una llamada previa llegó al servicio externo. Para una actualización de modelo prueba la restauración de sesiones existentes y define una migración explícita.",
+  "Decide con evidencia cuándo pasar de un flujo determinista a un agente. Compara tareas resueltas, intervenciones, costo y latencia de cola. El arnés también determina cómo se persisten sesiones, qué permisos se conceden, qué bibliotecas se reutilizan y quién mantiene el entorno.",
+  "El contexto activo es un presupuesto. Mantén estable el prefijo reutilizable, acerca la solicitud actual al final y retira resultados obsoletos. Al compactar, conserva identificadores de fuentes y decisiones vinculantes. Descubre solo las herramientas pertinentes si los esquemas ocupan demasiado."
+ ],
+ [
+  "Clasifica la interrupción antes de elegir recuperación. Una saturación admite espera y reintento acotado. Un contexto agotado necesita menos entrada. Un rechazo de seguridad conserva su resultado. Usa circuitos de protección y respuestas degradadas identificables. Valida residencia, herramientas y contratos antes de permitir un destino alternativo.",
+  "Con un límite de 100 000 tokens por minuto y un promedio de 2 500 por solicitud, caben unas 40 solicitudes por minuto aunque la cuota por número de peticiones sea mayor. Usa colas por cliente, control de admisión y reserva para tráfico interactivo. Pasa trabajos diferibles a lotes.",
+  "Trata la descripción y los parámetros de una herramienta como un contrato versionado. Ensaya la compatibilidad de clientes, permisos remotos, autenticación, tiempos de espera y rutas por gateway. Despliega a una fracción medible y conserva la versión anterior para revertir también prompt y esquema.",
+  "En un corpus estable, segmenta con límites semánticos y conserva metadatos. Usa embeddings para similitud, búsqueda léxica para nombres exactos y reordenación para seleccionar evidencia. Una búsqueda dirigida por agente ayuda cuando la siguiente consulta depende del resultado anterior. Mide recuperación, selección y fidelidad por separado."
+ ],
+ [
+  "Cada ejecución necesita una traza que conecte solicitud, turnos, llamadas a herramientas y estado final. Registra tiempos, cantidades de tokens, caché y referencias de evidencia. Cuando esté prohibido almacenar contenido, desactiva su captura en todos los destinos y verifica los registros. Mantén trazabilidad sin guardar razonamiento privado.",
+  "El indicador de servicio mide una propiedad observable y el objetivo fija su umbral y ventana. Si deben completarse 99 de cada 100 tareas y llegan 20 000, el presupuesto de fallo es 200. Mide también calidad por versión, costos inesperados y respuestas sin evidencia.",
+  "El muestreo uniforme permite estimar tasas frecuentes. Conserva más ejemplos de errores raros para investigarlos. Si se captura el 100 % de fallos y el 1 % de éxitos, cada éxito representa aproximadamente cien originales. Corrige ese sesgo antes de informar porcentajes globales."
+ ],
+ [
+  "Reproduce el primer turno que se aparta del resultado esperado. Congela herramientas, evidencia y versiones. Si inyectar el fragmento correcto arregla la respuesta, investiga recuperación. Si la herramienta devolvió lo correcto pero el agente recibió otra cosa, examina el arnés. Repite las pruebas cuando haya variación entre ejecuciones.",
+  "Durante la incidencia, identifica cohortes y efectos, detén operaciones peligrosas y restaura la versión estable. Comunica alcance, mitigación y próxima actualización. Después incorpora el ejemplo a las evaluaciones, mejora la observabilidad y asigna responsable y fecha a cada medida preventiva."
+ ],
+ [
+  "Separa el conjunto de desarrollo del conjunto reservado. Incluye pruebas de comportamiento y casos de negocio. Para recuperación mide cuántos fragmentos seleccionados son relevantes. Para generación mide qué afirmaciones tienen respaldo. En CI aplica límites independientes a regresiones críticas y vigila contaminación o saturación del conjunto.",
+  "Calibra la rúbrica con etiquetas humanas antes de automatizar decisiones. Usa pares con orden invertido, longitud controlada y modelos de origen ocultos. Mide acuerdo entre personas para estimar la ambigüedad de la tarea. Recalibra si cambia el juez.",
+  "Asigna usuarios de forma estable a control y variante. Evita que conversaciones de un mismo usuario contaminen ambos grupos. Mide éxito de la tarea, efectos adversos y latencia. Combina una muestra aleatoria revisada con comentarios voluntarios y convierte errores confirmados en casos de prueba."
+ ],
+ [
+  "En una cascada suma el costo inicial y la probabilidad de escalar multiplicada por el costo adicional. Si el primer intento cuesta 2 unidades y uno de cada cinco activa otro de 10, el costo esperado es 4. Comprueba la calidad de los casos enrutados y define presupuesto por cliente. Incluye caché, lotes y picos en la previsión.",
+  "Distingue tiempo hasta el primer token, primera información útil y finalización. El streaming puede mejorar el primero sin reducir el último. Paraleliza lecturas independientes, elimina esperas redundantes y ajusta esfuerzo y caché sobre el camino crítico. Compara percentiles antes y después."
+ ],
+ [
+  "Combina filtros de entrada y salida, redacción de información personal, aislamiento, hooks, permisos mínimos y aprobación vinculada a la operación. Si hay duda sobre una acción irreversible, conserva una alternativa segura. Evalúa falsos positivos y negativos con casos representativos.",
+  "Identifica la combinación de datos privados, entrada externa y capacidad de comunicación. Aísla esas capacidades, controla lo que persiste en memoria y verifica procedencia de las herramientas MCP. Usa ejercicios defensivos con datos sintéticos y criterios de OWASP para aplicaciones con LLM y NIST AI RMF.",
+  "Asigna identidad de carga de trabajo, credenciales temporales y permisos por operación. El registro de auditoría debe permitir reconstruir quién solicitó, qué política decidió y qué efecto ocurrió, sin almacenar secretos ni contenido innecesario."
+ ],
+ [
+  "Distribuye tareas con propietarios y contratos de interfaz. Usa worktrees separados y una cola de integración que vuelva a ejecutar pruebas sobre el estado combinado. Mide conflictos, cambios descartados y tiempo de espera para saber cuándo frenar el paralelismo.",
+  "Si la generación supera la revisión, limita el trabajo en curso. Inicia el revisor automático en modo observación, compara los hallazgos con revisiones humanas y examina falsos bloqueos antes de convertir cualquier comprobación en condición de integración.",
+  "Distingue tareas por objetivo, calendario y evento. Cada ejecución necesita identidad, límite temporal, criterio de fin, persistencia, aviso y canal de escalamiento. Frente a eventos repetidos, asegúrate de que una sola ejecución sea responsable del incidente.",
+  "Separa políticas administradas, permisos por equipo y preferencias personales. Mantén un catálogo revisado de Skills, prompts y servidores MCP. Versiona cambios de gateway, reglas y telemetría, y prueba su aplicación en un repositorio limpio antes de ampliar el despliegue."
+ ]
+]

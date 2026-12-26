@@ -1,0 +1,1008 @@
+[
+  {
+    "code": "CCAO-F",
+    "role": "Associate",
+    "level": "Foundations",
+    "version": "1.1",
+    "url": "https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161305/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
+    "domains": [
+      {
+        "n": 1,
+        "en": "Task Definition and Prompting",
+        "weight": 15,
+        "quota": 11,
+        "topics": [
+          "Prompt Construction",
+          "Task Decomposition and Sequencing",
+          "Prompt Diagnosis and Iteration"
+        ],
+        "page": 4,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Definición de tareas y prompts",
+        "fr": "Définir une tâche et son prompt",
+        "ja": "タスク設計とプロンプト",
+        "pages": [
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "n": 2,
+        "en": "Output Evaluation and Quality Control",
+        "weight": 20,
+        "quota": 14,
+        "topics": [
+          "Output Evaluation and Fitness for Purpose",
+          "Hallucination Detection and Verification",
+          "Review Depth and Escalation",
+          "Output Adaptation and Format Selection"
+        ],
+        "page": 5,
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Evaluación y control de calidad",
+        "fr": "Évaluation et contrôle qualité",
+        "ja": "出力評価と品質管理",
+        "pages": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "n": 3,
+        "en": "Capability, Model, and Context Selection",
+        "weight": 15,
+        "quota": 10,
+        "topics": [
+          "Capability Selection",
+          "Model and Effort Selection",
+          "Context and Memory Management"
+        ],
+        "page": 5,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Capacidades, modelo y contexto",
+        "fr": "Capacités, modèle et contexte",
+        "ja": "機能・モデル・コンテキストの選択",
+        "pages": [
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "n": 4,
+        "en": "Workflow Design and Integration",
+        "weight": 18,
+        "quota": 13,
+        "topics": [
+          "End-to-End Deliverable Workflows",
+          "Delegation and Workflow Redesign",
+          "Repeatable Workflow Design",
+          "Capability Communication"
+        ],
+        "page": 6,
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Diseño e integración de flujos",
+        "fr": "Conception et intégration des flux",
+        "ja": "ワークフロー設計と統合",
+        "pages": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "n": 5,
+        "en": "Configuration and Knowledge Management",
+        "weight": 15,
+        "quota": 10,
+        "topics": [
+          "Project Configuration",
+          "Connector and Knowledge Management",
+          "Persistent-Instruction Design",
+          "Configuration Lifecycle and Degradation"
+        ],
+        "page": 6,
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Configuración y conocimiento",
+        "fr": "Configuration et connaissances",
+        "ja": "設定とナレッジ管理",
+        "pages": [
+          6,
+          6,
+          7,
+          7
+        ]
+      },
+      {
+        "n": 6,
+        "en": "Responsible Use, Data Protection, and Governance",
+        "weight": 17,
+        "quota": 12,
+        "topics": [
+          "Use-Case Appropriateness",
+          "Data Protection in Practice",
+          "Policy, Ethics, and Diligence"
+        ],
+        "page": 7,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Uso responsable y protección de datos",
+        "fr": "Usage responsable et protection des données",
+        "ja": "責任ある利用とデータ保護",
+        "pages": [
+          7,
+          7,
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CCDV-F",
+    "role": "Developer",
+    "level": "Foundations",
+    "version": "1.1",
+    "url": "https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161303/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
+    "domains": [
+      {
+        "n": 1,
+        "en": "Agents and Workflows",
+        "weight": 17,
+        "quota": 12,
+        "topics": [
+          "Architecture and Runtime Selection",
+          "Agent SDK Construction and Hooks",
+          "Agent Pattern Diagnosis"
+        ],
+        "page": 4,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Agentes y flujos de trabajo",
+        "fr": "Agents et flux de travail",
+        "ja": "エージェントとワークフロー",
+        "pages": [
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "n": 2,
+        "en": "Applications and Integration",
+        "weight": 20,
+        "quota": 14,
+        "topics": [
+          "Messages API Mechanics",
+          "Application Boundary and Surface Behavior",
+          "Configuration and SDLC Integration",
+          "Integration Resilience"
+        ],
+        "page": 5,
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Aplicaciones e integración",
+        "fr": "Applications et intégration",
+        "ja": "アプリケーションと統合",
+        "pages": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "n": 3,
+        "en": "Claude Code",
+        "weight": 8,
+        "quota": 6,
+        "topics": [
+          "Claude Code Operation",
+          "Claude Code Customization and Extension"
+        ],
+        "page": 5,
+        "points": [
+          1,
+          1
+        ],
+        "es": "Claude Code",
+        "fr": "Claude Code",
+        "ja": "Claude Code",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "n": 4,
+        "en": "Eval, Testing, and Debugging",
+        "weight": 10,
+        "quota": 7,
+        "topics": [
+          "Evaluation Design",
+          "Failure-Mode Diagnosis"
+        ],
+        "page": 6,
+        "points": [
+          1,
+          1
+        ],
+        "es": "Evaluación, pruebas y depuración",
+        "fr": "Évaluation, tests et débogage",
+        "ja": "評価・テスト・デバッグ",
+        "pages": [
+          6,
+          6
+        ]
+      },
+      {
+        "n": 5,
+        "en": "Model Selection and Optimization",
+        "weight": 12,
+        "quota": 8,
+        "topics": [
+          "Generation Mechanics and Model Options",
+          "Model Tier Selection and Release Planning",
+          "Cost Diagnosis and Optimization"
+        ],
+        "page": 6,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Selección y optimización de modelos",
+        "fr": "Choix et optimisation des modèles",
+        "ja": "モデル選定と最適化",
+        "pages": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "n": 6,
+        "en": "Prompt and Context Engineering",
+        "weight": 15,
+        "quota": 10,
+        "topics": [
+          "Context Management for Long-Running Sessions",
+          "Prompt Revision",
+          "Structured Output and Defensive Parsing",
+          "Grounding and Source Citation"
+        ],
+        "page": 7,
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Prompts y gestión del contexto",
+        "fr": "Prompts et gestion du contexte",
+        "ja": "プロンプトとコンテキスト設計",
+        "pages": [
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      {
+        "n": 7,
+        "en": "Security and Safety",
+        "weight": 8,
+        "quota": 6,
+        "topics": [
+          "Prompt Injection and Jailbreak Defense",
+          "Deterministic Guardrails and Least Privilege",
+          "API Key and Credential Handling"
+        ],
+        "page": 7,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Seguridad y protección",
+        "fr": "Sécurité et sûreté",
+        "ja": "セキュリティと安全性",
+        "pages": [
+          7,
+          7,
+          7
+        ]
+      },
+      {
+        "n": 8,
+        "en": "Tools and MCP",
+        "weight": 10,
+        "quota": 7,
+        "topics": [
+          "Tool Design and Response Shaping",
+          "MCP Server Development and Integration",
+          "Capability Mechanism Selection"
+        ],
+        "page": 8,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Herramientas y MCP",
+        "fr": "Outils et MCP",
+        "ja": "ツールと MCP",
+        "pages": [
+          8,
+          8,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CCDV-P",
+    "role": "Developer",
+    "level": "Professional",
+    "version": "1.0",
+    "url": "https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161300/Claude_Certified_Developer-Professional_Exam_Guide.pdf",
+    "domains": [
+      {
+        "n": 1,
+        "en": "Advanced Agent Architecture and Orchestration",
+        "weight": 17,
+        "quota": 12,
+        "topics": [
+          "Multi-Agent Orchestration",
+          "Durable Execution and State Management",
+          "Architecture Selection at Scale",
+          "Context and Memory Architecture"
+        ],
+        "page": 4,
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Arquitectura avanzada y orquestación de agentes",
+        "fr": "Architecture avancée et orchestration des agents",
+        "ja": "高度なエージェント設計と連携",
+        "pages": [
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "n": 2,
+        "en": "Production Integration, Reliability, and Knowledge Grounding",
+        "weight": 20,
+        "quota": 14,
+        "topics": [
+          "Reliability Engineering for Claude Services",
+          "Scale and Throughput Management",
+          "Production MCP and Change Management",
+          "Retrieval and Knowledge Grounding at Scale"
+        ],
+        "page": 5,
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Integración, fiabilidad y fuentes en producción",
+        "fr": "Intégration, fiabilité et sources en production",
+        "ja": "本番統合・信頼性・根拠づけ",
+        "pages": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "n": 3,
+        "en": "Observability and Production Monitoring",
+        "weight": 12,
+        "quota": 8,
+        "topics": [
+          "Telemetry and Instrumentation",
+          "Production Monitoring and Alerting",
+          "Trace Analysis at Scale"
+        ],
+        "page": 6,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Observabilidad y monitoreo",
+        "fr": "Observabilité et supervision",
+        "ja": "可観測性と本番監視",
+        "pages": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "n": 4,
+        "en": "Advanced Debugging and Incident Response",
+        "weight": 10,
+        "quota": 7,
+        "topics": [
+          "Complex Failure Diagnosis",
+          "Incident Response and Learning Loops"
+        ],
+        "page": 6,
+        "points": [
+          1,
+          1
+        ],
+        "es": "Depuración avanzada e incidentes",
+        "fr": "Débogage avancé et incidents",
+        "ja": "高度なデバッグと障害対応",
+        "pages": [
+          6,
+          6
+        ]
+      },
+      {
+        "n": 5,
+        "en": "Evaluation Engineering and Quality Assurance",
+        "weight": 12,
+        "quota": 8,
+        "topics": [
+          "Evaluation System Design",
+          "LLM-as-Judge Engineering",
+          "Online Quality Measurement"
+        ],
+        "page": 6,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Ingeniería de evaluación y calidad",
+        "fr": "Ingénierie de l’évaluation et qualité",
+        "ja": "評価設計と品質保証",
+        "pages": [
+          6,
+          7,
+          7
+        ]
+      },
+      {
+        "n": 6,
+        "en": "Cost and Latency Optimization at Scale",
+        "weight": 8,
+        "quota": 6,
+        "topics": [
+          "Cost Architecture at Scale",
+          "Latency Engineering"
+        ],
+        "page": 7,
+        "points": [
+          1,
+          1
+        ],
+        "es": "Costo y latencia a escala",
+        "fr": "Coût et latence à grande échelle",
+        "ja": "大規模運用のコストと遅延",
+        "pages": [
+          7,
+          7
+        ]
+      },
+      {
+        "n": 7,
+        "en": "Runtime Guardrails and Production Security",
+        "weight": 11,
+        "quota": 8,
+        "topics": [
+          "Runtime Guardrail Systems",
+          "Threat Defense and Adversarial Testing for Agentic Systems",
+          "Identity, Secrets, and Audit at Scale"
+        ],
+        "page": 7,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Controles y seguridad en producción",
+        "fr": "Contrôles et sécurité en production",
+        "ja": "実行時の制御と本番セキュリティ",
+        "pages": [
+          7,
+          7,
+          8
+        ]
+      },
+      {
+        "n": 8,
+        "en": "Agent Fleet Operations for Software Delivery",
+        "weight": 10,
+        "quota": 7,
+        "topics": [
+          "Parallel Agent Orchestration for Engineering Work",
+          "Verification and AI Code Review Operations",
+          "Unattended and Event-Driven Agent Operations",
+          "Organization-Wide Coding Agent Configuration"
+        ],
+        "page": 8,
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Equipos de agentes para desarrollo",
+        "fr": "Flottes d’agents de développement",
+        "ja": "開発エージェント群の運用",
+        "pages": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CCAR-F",
+    "role": "Architect",
+    "level": "Foundations",
+    "version": "1.2",
+    "url": "https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161298/Claude_Certified_Architect_-_Foundations_Exam_Guide_v1.2.pdf",
+    "domains": [
+      {
+        "n": 1,
+        "en": "Agentic Architecture & Orchestration",
+        "weight": 27,
+        "quota": 16,
+        "topics": [
+          "Agent loop lifecycle",
+          "Coordinator and specialist roles",
+          "Worker invocation and isolation",
+          "Enforced steps and handoffs",
+          "Hooks and normalization",
+          "Task decomposition",
+          "Resuming and forking"
+        ],
+        "page": 5,
+        "points": [
+          6,
+          8,
+          8,
+          6,
+          6,
+          6,
+          8
+        ],
+        "es": "Arquitectura y orquestación de agentes",
+        "fr": "Architecture et orchestration des agents",
+        "ja": "エージェント設計とオーケストレーション",
+        "pages": [
+          5,
+          5,
+          6,
+          7,
+          7,
+          8,
+          8
+        ]
+      },
+      {
+        "n": 2,
+        "en": "Tool Design & MCP Integration",
+        "weight": 18,
+        "quota": 11,
+        "topics": [
+          "Tool contracts",
+          "Typed MCP errors",
+          "Tool permissions and selection",
+          "MCP configuration",
+          "Built-in file and shell tools"
+        ],
+        "page": 9,
+        "points": [
+          8,
+          8,
+          9,
+          9,
+          9
+        ],
+        "es": "Diseño de herramientas e integración MCP",
+        "fr": "Conception des outils et intégration MCP",
+        "ja": "ツール設計と MCP 統合",
+        "pages": [
+          9,
+          9,
+          10,
+          11,
+          11
+        ]
+      },
+      {
+        "n": 3,
+        "en": "Claude Code Configuration & Workflows",
+        "weight": 20,
+        "quota": 12,
+        "topics": [
+          "CLAUDE.md scopes and imports",
+          "Commands and Skills",
+          "Conditional rules",
+          "Planning versus execution",
+          "Iterative refinement",
+          "Continuous integration"
+        ],
+        "page": 12,
+        "points": [
+          10,
+          9,
+          6,
+          8,
+          9,
+          14
+        ],
+        "es": "Configuración y flujos de Claude Code",
+        "fr": "Configuration et flux Claude Code",
+        "ja": "Claude Code の設定と運用",
+        "pages": [
+          12,
+          13,
+          13,
+          14,
+          15,
+          15
+        ]
+      },
+      {
+        "n": 4,
+        "en": "Prompt Engineering & Structured Output",
+        "weight": 20,
+        "quota": 12,
+        "topics": [
+          "Precision criteria",
+          "Few-shot examples",
+          "Schema-constrained extraction",
+          "Semantic checks and retries",
+          "Batch processing",
+          "Independent review"
+        ],
+        "page": 16,
+        "points": [
+          6,
+          9,
+          10,
+          8,
+          8,
+          6
+        ],
+        "es": "Prompts y resultados estructurados",
+        "fr": "Prompts et sorties structurées",
+        "ja": "プロンプトと構造化出力",
+        "pages": [
+          16,
+          17,
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "n": 5,
+        "en": "Context Management & Reliability",
+        "weight": 15,
+        "quota": 9,
+        "topics": [
+          "Long conversations",
+          "Escalation and ambiguity",
+          "Partial failures",
+          "Large codebases",
+          "Calibrated human review",
+          "Provenance and uncertainty"
+        ],
+        "page": 20,
+        "points": [
+          11,
+          9,
+          8,
+          9,
+          8,
+          9
+        ],
+        "es": "Contexto y fiabilidad",
+        "fr": "Contexte et fiabilité",
+        "ja": "コンテキストと信頼性",
+        "pages": [
+          20,
+          21,
+          22,
+          22,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CCAR-P",
+    "role": "Architect",
+    "level": "Professional",
+    "version": "1.1",
+    "url": "https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161304/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf",
+    "domains": [
+      {
+        "n": 1,
+        "en": "Solution Design and Architecture",
+        "weight": 18,
+        "quota": 13,
+        "topics": [
+          "Task Delegation Between Claude and Humans",
+          "End-to-End Architecture Evaluation",
+          "Architectural Pattern Selection",
+          "Orchestrator and Subagent Decomposition",
+          "Value-Based Architectural Decisions",
+          "Deployment Surface and Agent Runtime Selection"
+        ],
+        "page": 4,
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Diseño y arquitectura de soluciones",
+        "fr": "Conception et architecture des solutions",
+        "ja": "ソリューション設計",
+        "pages": [
+          4,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "n": 2,
+        "en": "Claude Models, Prompting, and Context Engineering",
+        "weight": 13,
+        "quota": 9,
+        "topics": [
+          "Model Tier Selection",
+          "System Prompt Diagnosis and Revision",
+          "Prompting Technique Selection",
+          "Context Composition and Token Economics",
+          "Cache Breakpoints and Reusable Packaging",
+          "Reasoning Effort and Context Lifecycle"
+        ],
+        "page": 5,
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Modelos, prompts y contexto",
+        "fr": "Modèles, prompts et contexte",
+        "ja": "モデル・プロンプト・コンテキスト",
+        "pages": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "n": 3,
+        "en": "Integration",
+        "weight": 21,
+        "quota": 15,
+        "topics": [
+          "Least-Privilege Tool Configuration",
+          "Authentication and Authorization Posture",
+          "Relieving the Binding Performance Constraint",
+          "Instrumentation and Monitoring Gaps",
+          "Retrieval Architecture Selection",
+          "Connection Mechanism Selection",
+          "Progressive Discovery vs. Monolithic Context Loading",
+          "Production Reliability Controls"
+        ],
+        "page": 6,
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Integración de sistemas",
+        "fr": "Intégration des systèmes",
+        "ja": "システム統合",
+        "pages": [
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      {
+        "n": 4,
+        "en": "Evaluation, Testing, and Optimization",
+        "weight": 17,
+        "quota": 12,
+        "topics": [
+          "Evaluation Coverage Gaps",
+          "Deriving Evaluations from Business Processes",
+          "LLM-as-Judge Design and Bias",
+          "Experimental Design for Configuration Comparison",
+          "Root-Cause Isolation from Logs and Traces",
+          "Cost and Latency Optimization",
+          "Model Version Migration"
+        ],
+        "page": 7,
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Evaluación, pruebas y optimización",
+        "fr": "Évaluation, tests et optimisation",
+        "ja": "評価・テスト・最適化",
+        "pages": [
+          7,
+          7,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "n": 5,
+        "en": "Governance, Safety, and Risk Management",
+        "weight": 16,
+        "quota": 11,
+        "topics": [
+          "Guardrail Placement",
+          "Prompt Injection Surface and Controls",
+          "Risk Assessment and Ranking",
+          "Human-in-the-Loop Checkpoints",
+          "Architectural Controls for Compliance Obligations",
+          "Bias Source Identification and Mitigation"
+        ],
+        "page": 8,
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "es": "Gobernanza, seguridad y riesgos",
+        "fr": "Gouvernance, sécurité et risques",
+        "ja": "ガバナンス・安全性・リスク",
+        "pages": [
+          8,
+          8,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      {
+        "n": 6,
+        "en": "Stakeholder Communication and Lifecycle Management",
+        "weight": 7,
+        "quota": 5,
+        "topics": [
+          "Unsupportable Commitments in Requirements and SLAs",
+          "Architecture Decision Records",
+          "Operational Handoff Completeness"
+        ],
+        "page": 9,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Comunicación y ciclo de vida",
+        "fr": "Communication et cycle de vie",
+        "ja": "関係者との調整とライフサイクル",
+        "pages": [
+          9,
+          9,
+          9
+        ]
+      },
+      {
+        "n": 7,
+        "en": "Developer Productivity and Operational Enablement",
+        "weight": 8,
+        "quota": 5,
+        "topics": [
+          "Packaging and Distributing Claude Code Workflows",
+          "Agent SDK and Claude Code Configuration",
+          "Accountability for AI-Generated Code"
+        ],
+        "page": 10,
+        "points": [
+          1,
+          1,
+          1
+        ],
+        "es": "Productividad y operación del equipo",
+        "fr": "Productivité et exploitation",
+        "ja": "開発生産性と運用支援",
+        "pages": [
+          10,
+          10,
+          10
+        ]
+      }
+    ]
+  }
+]

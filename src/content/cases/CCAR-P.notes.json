@@ -1,0 +1,55 @@
+[
+ [
+  "Define qué puede sugerir el modelo, qué valida un programa y quién acepta el riesgo residual. Para cada paso, considera impacto, reversibilidad y trazabilidad de la decisión.",
+  "Dibuja entrada, almacenamiento, transformación, respuesta y retroalimentación. Introduce una carga máxima o un cambio de permisos y localiza el primer componente que incumple la condición.",
+  "Compara un modelo aumentado con herramientas, un flujo fijo, un agente y un Skill reutilizable. Un procedimiento estable exige menos autonomía que una investigación con pasos imprevisibles.",
+  "El coordinador necesita contratos por rama, control de dependencias, plazos y evidencia de resultados parciales. Divide por responsabilidad observable y define cómo sintetizar respuestas contradictorias.",
+  "Cuantifica beneficios frente a la operación anterior. Incluye supervisión, mantenimiento, retrasos, fallos y consecuencias. Una mejora técnica puede destruir valor si aumenta la revisión humana.",
+  "Compara Anthropic API, Amazon Bedrock, Google Vertex AI y Microsoft Foundry según restricciones y disponibilidad real. Después compara bucle propio con Messages API, Agent SDK, Claude Code sin interfaz y Managed Agents según custodia, aislamiento, estado y operación."
+ ],
+ [
+  "Primero descarta opciones que violen una restricción imprescindible. Entre las viables, mide calidad, costo y latencia con la misma distribución de entradas. Justifica por qué las alternativas quedan fuera.",
+  "Una instrucción de sistema fija alcance, prioridad, comportamiento ante incertidumbre y formato. Si produce resultados inconsistentes, contrasta un ejemplo válido y otro inválido para identificar la especificación ausente.",
+  "Zero-shot funciona con criterios claros. Few-shot aclara fronteras. El razonamiento nativo ayuda con decisiones complejas y los esquemas garantizan forma. Escoge la intervención que ataque el fallo observado.",
+  "Multiplica tokens por volumen y distingue la parte constante de las consultas, la evidencia recuperada, los turnos previos y la respuesta generada. Reduce primero lo que ocupa más y aporta menos.",
+  "Ordena reglas comunes, contexto de proyecto y petición particular por frecuencia de cambio. Coloca los puntos de caché tras bloques estables. Un Skill permite cargar procedimientos solo cuando hagan falta.",
+  "Reserva mayor esfuerzo para los casos que lo justifiquen. Edita resultados antiguos, compacta estados y usa memoria mantenida para información que deba sobrevivir a la sesión. Comprueba que no se pierdan restricciones."
+ ],
+ [
+  "Diseña permisos por operación y recurso. Evita habilitar acciones amplias por comodidad cuando baste una consulta. Comprueba el efecto de permitir combinaciones de herramientas.",
+  "Separa identidad del usuario, identidad del servicio y autoridad delegada. Limita alcance y duración de credenciales y resuelve autorizaciones sobre el recurso real en cada llamada.",
+  "Si falta evidencia relevante, analiza profundidad y clasificación de búsqueda. Si la latencia proviene de múltiples llamadas, revisa dependencias, caché y paralelismo antes de cambiar de modelo.",
+  "Relaciona cada síntoma con una señal observable. Combina trazas de herramientas, duración por etapa, presupuesto de tokens y resultado del negocio. Una alerta de disponibilidad no detecta por sí sola una respuesta deficiente.",
+  "El contexto completo simplifica corpus pequeños. RAG indexado favorece búsquedas repetidas. La búsqueda agéntica permite consultas sucesivas. Añade contexto a los fragmentos y define una alternativa si no hay evidencia fiable.",
+  "Una API o CLI directa cubre integraciones controladas. MCP permite descubrimiento en varios clientes. Una entrega entre agentes transfiere responsabilidad y estado. Compara costo, autenticación, latencia y propiedad de la tarea.",
+  "Si solo se usan dos herramientas entre cientos, descubre descripciones cuando hagan falta. Si el catálogo es pequeño y estable, cargarlo al inicio puede evitar una búsqueda adicional.",
+  "Distingue cuota agotada, caída transitoria, petición inválida y escritura de estado incierto. Combina espera con variación, límites, idempotencia y destinos alternativos que conserven garantías funcionales."
+ ],
+ [
+  "Mide exactitud, respaldo, costo, tiempo, seguridad y cumplimiento. Decide si se evalúa una respuesta, una llamada o una trayectoria completa. Añade la métrica que habría detectado el último fallo.",
+  "Define el resultado observable en el proceso real. Mezcla pruebas de reglas, revisión experta y una muestra de tráfico representativa según la decisión que dependa del resultado.",
+  "Prueba sesgo por orden, verbosidad, preferencia por el propio modelo y deriva del juez. Oculta identificadores de origen y contrasta puntuaciones con una referencia humana estable.",
+  "Compara configuraciones emparejadas sobre los mismos ejemplos. Repite casos variables para estimar ruido antes de atribuir una diferencia al cambio. Distribuye el presupuesto entre variedad de casos y repeticiones.",
+  "Reconstruye la primera divergencia. Comprueba entrada, documentos recuperados, selección de modelo, herramientas, subagentes y salida almacenada. Sustituye una dependencia por una respuesta conocida.",
+  "Descompón el gasto en generación, contexto, caché y reintentos. Compara la latencia del camino crítico con el tiempo total acumulado de todas las ramas. Conserva una restricción explícita de calidad.",
+  "Ante una retirada de modelo, identifica el plazo disponible y evalúa la versión candidata. Conserva temporalmente la anterior cuando sea viable, ajusta instrucciones y valida una nueva línea base antes de migrar."
+ ],
+ [
+  "Sigue la ruta concreta del posible daño. Coloca el control en la frontera donde el sistema aún pueda impedirlo y conserva una prueba de uso legítimo para medir el costo de bloquear.",
+  "Identifica entradas externas, acceso privado y canales de salida. Limita capacidades y valida acciones fuera del modelo. Usa casos sintéticos para probar que la política resiste instrucciones incompatibles.",
+  "Clasifica amenazas por probabilidad, magnitud, exposición y posibilidad de recuperación. Prioriza la reducción de riesgo residual y asigna un responsable a cada riesgo aceptado.",
+  "Una revisión humana útil ocurre antes del efecto, con evidencia, consecuencias, alcance y opciones de rechazo. Una modificación posterior de los parámetros invalida la decisión previa.",
+  "Traduce los requisitos de residencia, aislamiento y conservación en controles comprobables. Incluye registros, copias, proveedores y destinos de telemetría. Verifica el alcance real de la retención cero.",
+  "Mantén fijas las respuestas al comparar rúbricas y mantén fija la rúbrica al cambiar muestras o instrucciones. Así se distinguen sesgos de datos, formulación y evaluación."
+ ],
+ [
+  "Distingue un objetivo operativo de una garantía contractual. Establece población, ventana de medición, exclusiones y procedimiento de escalamiento para resultados que no puedan garantizarse.",
+  "Un registro de decisión describe problema, restricciones, alternativas, opción adoptada, costos, riesgo residual y condición para revisar la elección. Debe servir a alguien que no estuvo en la reunión.",
+  "Una entrega operativa incluye dependencias, alertas, responsables, límites, acciones de recuperación y escalamiento. Valídala mediante un ensayo con el equipo que recibirá el servicio."
+ ],
+ [
+  "Distribuye Skills, hooks, subagentes, comandos y configuración MCP en un plugin revisado y versionado. Separa preferencias del equipo y políticas administradas obligatorias. Prueba la ejecución sin supervisión.",
+  "Compara las fuentes de configuración cargadas por Agent SDK y Claude Code, los permisos efectivos y las herramientas disponibles. Ensaya con una identidad limpia que carezca de preferencias personales.",
+  "Asigna responsable de revisión, pruebas y mantenimiento al aceptar código generado. Conserva evidencia del cambio y define quién puede revertirlo y bajo qué condiciones."
+ ]
+]

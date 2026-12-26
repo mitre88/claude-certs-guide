@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import type { Question } from "@/lib/content";
+import { record } from "@/lib/study";
+import { words } from "@/lib/words";
 import { useProgress, estimateScaled } from "@/lib/progress";
 import { t, type Lang } from "@/lib/i18n";
 
@@ -10,7 +12,7 @@ type Mode = "practice" | "mock";
 
 function shuffle<T>(arr: T[], seed: number): T[] {
   let s = seed >>> 0;
-  const rand = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 2 ** 32);
+  const rand = () => (s = (s * 1664525 + 1013904223) >>> 0) / 2 ** 32;
   const out = [...arr];
   for (let i = out.length - 1; i > 0; i--) {
     const j = Math.floor(rand() * (i + 1));
@@ -27,6 +29,7 @@ export function Quiz({
   minutes,
   passScaled = 720,
   domainTitles,
+  edition,
 }: {
   lang: Lang;
   questions: Question[];
@@ -35,8 +38,10 @@ export function Quiz({
   minutes?: number;
   passScaled?: number;
   domainTitles: Record<number, string>;
+  edition?: string;
 }) {
   const S = t(lang);
+  const tr = words(lang);
   const { recordAttempt, recordMock } = useProgress();
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<Record<string, string[]>>({});
@@ -46,6 +51,9 @@ export function Quiz({
   const [left, setLeft] = useState((minutes ?? 0) * 60);
   const started = useRef(Date.now());
   const recorded = useRef(false);
+  useEffect(() => {
+    document.querySelector(".ac-running")?.scrollIntoView({ block: "start", behavior: "instant" });
+  }, [idx, done]);
 
   const q = questions[idx];
   const total = questions.length;
@@ -54,14 +62,12 @@ export function Quiz({
   useEffect(() => {
     if (mode !== "mock" || done || !minutes) return;
     const t = setInterval(() => {
-      setLeft((s) => {
-        if (s <= 1) {
-          clearInterval(t);
-          setDone(true);
-          return 0;
-        }
-        return s - 1;
-      });
+      const remaining = Math.max(0, minutes * 60 - Math.floor((Date.now() - started.current) / 1000));
+      setLeft(remaining);
+      if (remaining === 0) {
+        clearInterval(t);
+        setDone(true);
+      }
     }, 1000);
     return () => clearInterval(t);
   }, [mode, done, minutes]);
@@ -85,6 +91,13 @@ export function Quiz({
   useEffect(() => {
     if (mode !== "mock" || !done || recorded.current) return;
     recorded.current = true;
+    if (edition) {
+      record(
+        questions.map((q) => ({ q, ok: isCorrect(q, picked[q.id]) })),
+        { code: cert, at: Date.now(), hits: score.correct, size: total, form: edition },
+      );
+      return;
+    }
     for (const qq of questions) {
       if (picked[qq.id]?.length) {
         recordAttempt({ qid: qq.id, cert, domain: qq.domain, correct: isCorrect(qq, picked[qq.id]) });
@@ -111,6 +124,8 @@ export function Quiz({
   const select = (key: string) => {
     if (mode === "practice" && revealed[q.id]) return;
     const cur = picked[q.id] ?? [];
+    if (edition && !cur.includes(key) && cur.length >= q.correct.length && q.type === "multiple-response")
+      return;
     if (q.type === "multiple-response") {
       setPicked({ ...picked, [q.id]: cur.includes(key) ? cur.filter((k) => k !== key) : [...cur, key] });
     } else {
@@ -120,10 +135,18 @@ export function Quiz({
 
   const reveal = () => {
     setRevealed({ ...revealed, [q.id]: true });
-    recordAttempt({ qid: q.id, cert, domain: q.domain, correct: isCorrect(q, picked[q.id]) });
+    if (edition) record([{ q, ok: isCorrect(q, sel) }]);
+    else recordAttempt({ qid: q.id, cert, domain: q.domain, correct: isCorrect(q, picked[q.id]) });
   };
 
-  const next = () => (idx < total - 1 ? setIdx(idx + 1) : setDone(true));
+  const next = () => {
+    if (idx < total - 1) setIdx(idx + 1);
+    else if (
+      mode !== "mock" ||
+      confirm(S.quiz.confirmDeliver(questions.filter((item) => picked[item.id]?.length).length, total))
+    )
+      setDone(true);
+  };
 
   // ---------- informe final ----------
   if (done) {
@@ -135,10 +158,15 @@ export function Quiz({
           <p className="label">{mode === "mock" ? S.quiz.resultMock : S.quiz.resultPractice}</p>
           <div className="mt-5 flex flex-wrap items-end gap-x-10 gap-y-6">
             <div>
-              <p className="numeral text-[clamp(3.5rem,10vw,6rem)]" style={{ color: passed ? "var(--verde)" : "var(--carmin)" }}>
-                {score.scaled}
+              <p
+                className="numeral text-[clamp(3.5rem,10vw,6rem)]"
+                style={{ color: edition ? "var(--ink)" : passed ? "var(--verde)" : "var(--carmin)" }}
+              >
+                {edition ? Math.round((100 * score.correct) / total) + "%" : score.scaled}
               </p>
-              <p className="label mt-2">{S.quiz.scaledLabel}</p>
+              <p className="label mt-2">
+                {edition ? tr("Precisión", "Accuracy", "Précision", "正答率") : S.quiz.scaledLabel}
+              </p>
             </div>
             <div>
               <p className="numeral text-[clamp(2rem,5vw,3rem)]">
@@ -153,20 +181,36 @@ export function Quiz({
             </div>
           </div>
 
-          <div
-            className="mt-8 border-l-2 p-4 text-sm"
-            style={{
-              borderColor: passed ? "var(--verde)" : "var(--carmin)",
-              background: passed ? "var(--verde-wash)" : "var(--carmin-wash)",
-            }}
-          >
-            <p className="font-bold">{passed ? S.quiz.abovePass(passScaled) : S.quiz.belowPass(passScaled)}</p>
-            <p className="mt-1.5" style={{ color: "var(--muted)" }}>
-              {S.quiz.scaledNote1}
-              <strong>{S.quiz.scaledNoteStrong}</strong>
-              {S.quiz.scaledNote2}
+          {edition ? (
+            <p className="ac-meta mt-6">
+              {tr(
+                "Resultado de práctica. El examen oficial utiliza una escala propia.",
+                "Practice result. The official exam uses a separate scale.",
+                "Résultat d’entraînement. L’examen utilise un autre barème.",
+                "練習結果です。公式試験では別の尺度が使われます。",
+              )}
             </p>
-          </div>
+          ) : (
+            <>
+              {" "}
+              <div
+                className="mt-8 border-l-2 p-4 text-sm"
+                style={{
+                  borderColor: passed ? "var(--verde)" : "var(--carmin)",
+                  background: passed ? "var(--verde-wash)" : "var(--carmin-wash)",
+                }}
+              >
+                <p className="font-bold">
+                  {passed ? S.quiz.abovePass(passScaled) : S.quiz.belowPass(passScaled)}
+                </p>
+                <p className="mt-1.5" style={{ color: "var(--muted)" }}>
+                  {S.quiz.scaledNote1}
+                  <strong>{S.quiz.scaledNoteStrong}</strong>
+                  {S.quiz.scaledNote2}
+                </p>
+              </div>
+            </>
+          )}
         </div>
 
         <div className="card p-8 sm:p-10">
@@ -184,11 +228,17 @@ export function Quiz({
                         <span className="label mr-2">D{d}</span>
                         {domainTitles[Number(d)]}
                       </p>
-                      <p className="label shrink-0" style={{ color: weak ? "var(--carmin)" : "var(--verde)" }}>
+                      <p
+                        className="label shrink-0"
+                        style={{ color: weak ? "var(--carmin)" : "var(--verde)" }}
+                      >
                         {s.correct}/{s.total} · {pct}%
                       </p>
                     </div>
-                    <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full" style={{ background: "var(--rule)" }}>
+                    <div
+                      className="mt-2 h-1.5 w-full overflow-hidden rounded-full"
+                      style={{ background: "var(--rule)" }}
+                    >
                       <div
                         className="bar-grow h-full rounded-full"
                         style={{ width: `${pct}%`, background: weak ? "var(--carmin)" : "var(--verde)" }}
@@ -196,7 +246,7 @@ export function Quiz({
                     </div>
                     {weak && (
                       <Link
-                        href={`/${lang}/cert/${cert}/dominio/${d}`}
+                        href={`/${lang}/cert/${cert}/${edition ? "aula" : "dominio"}/${d}`}
                         className="label mt-1.5 inline-block no-underline"
                         style={{ color: "var(--clay)" }}
                       >
@@ -213,7 +263,13 @@ export function Quiz({
           <p className="label mb-6">{S.quiz.reviewTitle(total)}</p>
           <div className="space-y-8">
             {questions.map((qq, i) => (
-              <Review key={qq.id} q={qq} n={i + 1} sel={picked[qq.id] ?? []} ok={isCorrect(qq, picked[qq.id])} />
+              <Review
+                key={qq.id}
+                q={qq}
+                n={i + 1}
+                sel={picked[qq.id] ?? []}
+                ok={isCorrect(qq, picked[qq.id])}
+              />
             ))}
           </div>
         </div>
@@ -235,7 +291,7 @@ export function Quiz({
   const shown = mode === "practice" && revealed[q.id];
   const answered = questions.filter((x) => (picked[x.id] ?? []).length > 0).length;
   const timeLow = mode === "mock" && left < 300;
-  const optionOrder = mode === "mock" ? shuffle(q.options, q.id.length * 7919) : q.options;
+  const optionOrder = !edition && mode === "mock" ? shuffle(q.options, q.id.length * 7919) : q.options;
 
   return (
     <div className="space-y-6">
@@ -244,7 +300,10 @@ export function Quiz({
         <p className="label">
           {idx + 1} <span style={{ color: "var(--rule)" }}>{S.quiz.of}</span> {total}
         </p>
-        <div className="h-1 flex-1 overflow-hidden rounded-full" style={{ background: "var(--rule)", minWidth: "6rem" }}>
+        <div
+          className="h-1 flex-1 overflow-hidden rounded-full"
+          style={{ background: "var(--rule)", minWidth: "6rem" }}
+        >
           <div
             className="h-full rounded-full transition-[width] duration-500"
             style={{ width: `${((idx + 1) / total) * 100}%`, background: "var(--clay)" }}
@@ -324,6 +383,10 @@ export function Quiz({
             return (
               <button
                 key={o.key}
+                aria-pressed={chosen}
+                aria-disabled={
+                  !!(edition && !chosen && sel.length >= q.correct.length && q.type === "multiple-response")
+                }
                 onClick={() => select(o.key)}
                 disabled={shown}
                 role={q.type === "multiple-choice" ? "radio" : "checkbox"}
@@ -335,7 +398,14 @@ export function Quiz({
                   className="label mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-[3px] border"
                   style={{
                     borderColor: chosen || (shown && right) ? "currentColor" : "var(--rule)",
-                    color: shown && right ? "var(--verde)" : shown && chosen ? "var(--carmin)" : chosen ? "var(--clay)" : "var(--muted)",
+                    color:
+                      shown && right
+                        ? "var(--verde)"
+                        : shown && chosen
+                          ? "var(--carmin)"
+                          : chosen
+                            ? "var(--clay)"
+                            : "var(--muted)",
                     fontWeight: 700,
                   }}
                 >
@@ -352,16 +422,17 @@ export function Quiz({
         {/* explicación (solo práctica) */}
         {shown && (
           <div className="rise mt-7 border-t pt-6" style={{ borderColor: "var(--rule)" }}>
-            <p
-              className="label"
-              style={{ color: isCorrect(q, sel) ? "var(--verde)" : "var(--carmin)" }}
-            >
+            <p className="label" style={{ color: isCorrect(q, sel) ? "var(--verde)" : "var(--carmin)" }}>
               {isCorrect(q, sel) ? S.quiz.correct : S.quiz.incorrect(q.correct.join(" + "))}
             </p>
             <p className="mt-3 leading-relaxed">{q.explanationEs}</p>
 
             {q.officialRationale && (
-              <p className="mt-3 border-l-2 pl-3.5 text-sm italic" style={{ borderColor: "var(--verde)", color: "var(--muted)" }} lang="en">
+              <p
+                className="mt-3 border-l-2 pl-3.5 text-sm italic"
+                style={{ borderColor: "var(--verde)", color: "var(--muted)" }}
+                lang="en"
+              >
                 {S.quiz.officialRationaleLabel} {q.officialRationale}
               </p>
             )}
@@ -403,7 +474,11 @@ export function Quiz({
         </button>
 
         {mode === "practice" && !shown ? (
-          <button className="btn" onClick={reveal} disabled={!sel.length}>
+          <button
+            className="btn"
+            onClick={reveal}
+            disabled={edition ? sel.length !== q.correct.length : !sel.length}
+          >
             {S.quiz.check}
           </button>
         ) : (

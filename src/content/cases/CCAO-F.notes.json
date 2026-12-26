@@ -1,0 +1,35 @@
+[
+ [
+  "Escribe una petición con el contexto que Claude desconoce, el rol, la tarea, el público, las restricciones y el formato de salida. Una prueba útil es entregársela a alguien que nunca haya visto el proyecto.",
+  "Separa investigación, cálculo y redacción. Cada etapa recibe una entrada verificable y entrega un resultado que puede rechazarse antes de continuar. Una conversación sirve para iterar y un proyecto guarda el contexto común.",
+  "Compara el borrador con un criterio concreto. Si falta un dato, aporta una fuente. Si hay ambigüedad, muestra un contraejemplo. Si la conversación arrastra premisas incompatibles, conserva las decisiones válidas y empieza de nuevo."
+ ],
+ [
+  "Usa una rúbrica con exactitud, cobertura, relevancia y adecuación al destinatario. Una errata puede corregirse localmente. Una conclusión sin respaldo necesita validación antes de utilizarse.",
+  "Descompón la respuesta en afirmaciones comprobables. Abre la fuente, ubica la evidencia y confirma fechas, unidades y población. Si la fuente no está disponible, registra la incertidumbre.",
+  "La profundidad del control depende del impacto y el uso. Una idea interna admite exploración. Una comunicación externa necesita comprobación independiente y una persona responsable de autorizarla.",
+  "Elige prosa para explicar, tablas para comparar y datos estructurados para transferir. Para cálculos exactos revisa las entradas y ejecuta el cálculo. Un Artifact permite iterar sobre una pieza y un Skill estandariza su elaboración."
+ ],
+ [
+  "Combina chat para consultas, Projects para materiales compartidos, investigación para fuentes, conectores para sistemas vigentes y ejecución de código para análisis reproducible. Comprueba primero qué funciones están habilitadas.",
+  "Prueba un modelo rápido en tareas delimitadas y evalúa mayor esfuerzo en decisiones complejas. Descarta cualquier alternativa que incumpla una condición imprescindible, aunque sea más económica.",
+  "El historial activo, la memoria y el conocimiento del proyecto tienen funciones distintas. Revisa y corrige recuerdos obsoletos, usa los controles de eliminación o una conversación de incógnito cuando proceda y conserva decisiones importantes en una fuente mantenida."
+ ],
+ [
+  "Para preparar un plan, define la decisión, investiga con referencias, verifica cifras mediante cálculos reproducibles y sintetiza acciones con responsables. Un control entre etapas evita que una fuente defectuosa determine todo el plan.",
+  "Asigna la generación de borradores a Claude, las excepciones de alto impacto a una persona y la revisión comparativa a ambos. Considera la reversibilidad de cada paso antes de automatizarlo.",
+  "Un flujo transferible define entradas, instrucciones, herramientas, salida de ejemplo, validación y propietario. Pide a otra persona que lo ejecute sin conocer el historial de la conversación.",
+  "Explica qué información usa la solución, qué falla, cómo detectarlo y quién interviene. Acompaña un ejemplo favorable con una limitación realista."
+ ],
+ [
+  "En un proyecto, separa reglas persistentes, materiales de conocimiento y consultas particulares. Revisa quién puede modificar instrucciones y qué documentos están vigentes.",
+  "Conserva una fuente autorizada por tema. Verifica permisos del conector, propietario, fecha de actualización y comportamiento cuando la fuente sea inaccesible o incompleta.",
+  "Una instrucción persistente debe funcionar en tareas normales y excepcionales. Define prioridades cuando coincidan varias reglas y deja las condiciones temporales en la petición específica.",
+  "Versiona instrucciones y fuentes. Repite casos conocidos al cambiar datos, modelo o configuración. Una caída gradual puede indicar conocimiento envejecido, fuentes duplicadas o reglas contradictorias."
+ ],
+ [
+  "Examina si la tarea es adecuada para IA según su finalidad, daño potencial y capacidad de revisión. Si falta autorización o no se puede verificar una decisión grave, limita el alcance o detén el uso.",
+  "Clasifica los datos y verifica las políticas del entorno antes de procesarlos. Elimina campos innecesarios, separa identificadores y limita acceso, destino y conservación.",
+  "La diligencia incluye transparencia, sesgo, propiedad intelectual y responsabilidad. Si ya existe una regla desconocida, capacita al equipo. Si nadie ha definido la regla, solicita una decisión de gobernanza."
+ ]
+]

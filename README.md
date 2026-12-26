@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Claude study guide
 
-## Getting Started
+An independent study classroom for the [Claude certification program](https://anthropic-partners.skilljar.com/page/partner-certifications). [Open the study index](https://curso-claude-web.vercel.app/es/ruta).
 
-First, run the development server:
+| Exam | Current guide | Domains | Topics | Items per practice form |
+| --- | --- | ---: | ---: | ---: |
+| Associate Foundations | 1.1 | 6 | 21 | 70 |
+| Developer Foundations | 1.1 | 8 | 24 | 70 |
+| Developer Professional | 1.0 | 8 | 25 | 70 |
+| Architect Foundations | 1.2 | 5 | 30 | 60 |
+| Architect Professional | 1.1 | 7 | 39 | 70 |
 
-```bash
+The December 2026 catalog includes topic-level page references to the official guides. Architect Foundations uses the 30 numbered task statements as its units. The knowledge and skill bullets under those statements are not counted as separate lessons. The four July 2026 editions retain their original content and deep links. The Architect Foundations November revision concerned administration.
+
+The interface, introductions and interactive labs are available in Spanish, English, French and Japanese. The expanded topic notes are in Spanish. Practice uses English terminology. Each of 180 original incidents supports four decision, diagnosis or verification exercises. Forms A and B reuse situations with different questions. This material is designed for preparation and does not predict a scaled score.
+
+## Development
+
+Use Node.js 22 or newer and the committed lockfile.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run audit:study
+npm run build
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The public checkout includes everything required for the build. The optional historical content importer is for maintainers with access to the original Markdown sources. It is not needed for regular development or deployment.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Update edition metadata, domain weights, quotas and page references in `src/content/editions.json`. A changed topic order requires reviewing the mapping in `src/lib/academy.ts`.
+- Each incident contains the observed problem, intervention, verification, flawed alternative and Spanish rationale. Keep the primary cases in objective order. Add supplemental cases with explicit mappings.
+- Run the audit after changing a guide. It checks each objective against written notes and both simulated forms, validates keys, quotas, coverage and archive presence, and exercises the lab mapping.
+- Verify the home, study path, lesson, quiz, archive and backup at desktop and mobile widths. Storage stays local to the browser. Export preserves current and July records separately.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See the official program for eligibility, terms, pricing and registration. This project is independent of Anthropic.

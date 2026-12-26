@@ -6,9 +6,10 @@
     "content": "node scripts/build-content.mjs",
     "dev": "next dev --turbopack",
     "dev:full": "npm run content && next dev --turbopack",
-    "build": "next build",
-    "build:local": "npm run content && next build",
-    "start": "next start"
+    "build": "npm run audit:study && next build",
+    "build:local": "npm run content && npm run build",
+    "start": "next start",
+    "audit:study": "node scripts/audit-study.cjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

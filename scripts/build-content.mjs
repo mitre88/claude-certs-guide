@@ -41,6 +41,8 @@ const FACT_PROSE_FIELDS = [
   'examDayRules', 'howToPrepare', 'registrationSteps', 'questionTypes',
 ]
 
+// This importer only rebuilds the historical July library.
+await Promise.all(CODES.map(code => access(join(SOURCE,code,'facts.json'))))
 const highlighter = await createHighlighter({
   themes: ['vitesse-light', 'vitesse-dark'],
   langs: ['python', 'typescript', 'javascript', 'json', 'bash', 'yaml', 'markdown', 'xml', 'text'],
@@ -248,8 +250,19 @@ async function buildLocale(locale) {
 
 await mkdir(OUT_DIR, { recursive: true })
 
+const checked = []
 for (const locale of LOCALES) {
   const bundle = await buildLocale(locale)
+  const chapters = bundle.certs.flatMap(c => c.domains)
+  if (bundle.certs.length !== 4 || chapters.length !== 27 ||
+      chapters.some(d => !d.html || (locale !== 'es' && !d.translated)) ||
+      bundle.certs.reduce((n,c) => n+c.questions.length,0) < 282) {
+    throw new Error('Incomplete historical sources for '+locale+' — existing files were preserved')
+  }
+  checked.push(bundle)
+}
+for (const bundle of checked) {
+  const locale = bundle.locale
   await writeFile(join(OUT_DIR, `bundle.${locale}.json`), JSON.stringify(bundle))
   const totalQ = bundle.certs.reduce((s, c) => s + c.stats.questions, 0)
   const translated = bundle.certs.reduce((s, c) => s + c.domains.filter((d) => d.translated).length, 0)
